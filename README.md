@@ -154,32 +154,14 @@ The same codes carry the view into the two things that leave the page (2026-10-2
   kept but muted — charcoal disc, desaturated gold strokes, lines thickened
   a touch for ~46px. The site shows them unfiltered in both themes
   (`.venue-mark`), unlike the team crests.
-- `scripts/soldout-check.mjs` + `scripts/soldout-run.sh` + `docker/soldout-browser/`
-  — sold-out status for the Ticketmaster venues (the arena, the two stadiums
-  and, since 2026-10-05, the Paramount) and, since 2026-10-06, the Crocodile's
-  TicketWeb pages (`scripts/ticketweb.mjs`: a plain fetch reads the page's
-  status — On Sale / Sold Out / Off Sale — and its ticket types, which carry
-  availability letters rather than counts; keyed `TW<id>` in soldout.json;
-  `--ticketweb` runs just that pass; the Showboxes sell through AXS, which has
-  no key and no readable page, so they carry nothing), a
-  **local** job: Ticketmaster's
-  public APIs carry no availability and its ticket pages are bot-walled for
-  anything but a real windowed browser, so a launchd agent
-  (`scripts/launchd/net.fosdal.lqa-soldout.plist`, 3am and 3pm) starts a
-  Chromium-on-Xvfb container (OrbStack), drives it over the DevTools port
-  through each on-sale event's page, reads the page's own inventory call
-  (box-office and resale counts), stops the container and commits
-  `scripts/data/soldout.json`; the push triggers the build, which stamps
-  `tickets` and `soldOut` onto the feed — and onto the home teams' **away
-  games** in teams.json: the checker also finds each club's away games of the
-  next 45 days on Ticketmaster (by club name and date, primary listings only —
-  MLB hosts sell through MLB's own system and show only as resale there, so
-  those games carry nothing) and reads the host's page the same way. `--list`
-  prints what a run would check, without a browser; `--away` checks only the
-  away games (a partial run keeps the rest of the last one). Missed runs (Mac asleep) coalesce
-  into one at wake; a blocked run leaves events `unknown`, never wrongly
-  flagged. By hand: `scripts/soldout-run.sh [--limit N]`, `NO_PUSH=1` to skip
-  the commit; log in `~/Library/Logs/lqa-soldout.log`.
+- Sold-out status and seat counts come from here-core's shared checker
+  (`tools/soldout/run.sh` there, a launchd job on a Mac, twice a day): every
+  site's Ticketmaster and TicketWeb events, this site's own checked venues
+  (city.js `soldOut: 'tm'` / `'ticketweb'`) months ahead, and the clubs' away
+  games of the next 45 days. It pushes `soldout.json` and `capacity.json` to
+  here-core's `soldout` branch; the build reads both from there. This repo's
+  own job (`scripts/soldout-run.sh`, `docker/soldout-browser/`,
+  `net.fosdal.lqa-soldout`) was retired on moving there.
 - `.github/workflows/events.yml` — cron + push → test, fetch, deploy to Pages.
 
 ## Another city

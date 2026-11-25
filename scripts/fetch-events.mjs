@@ -383,7 +383,6 @@ await build({
   feedUrlOld: 'https://lqa.here.events/events.json',
   archiveUrl: 'https://raw.githubusercontent.com/sfosdal/lqa-events/archive/events-archive.json',
   church: false,
-  soldoutUrl: '', // this repo's own scripts/data/soldout.json (scripts/soldout-run.sh), which also carries the clubs' away games
   // Dedicated per-venue sources run first (better times and ticket links): the Ticketmaster venues (city.js `tm`), in
   // the city's order, the venues' own calendars (city.js `feed`), then the readers above. Every venue is read from
   // Ticketmaster AND its own events site (Steve, 2026-10-26); one of the two leads and the other is SECONDARY (city.js
@@ -431,7 +430,7 @@ await build({
   // events it has not seen.
   afterInject: async (merged, { archived, today }) => {
     let seed = {};
-    try { seed = JSON.parse(readFileSync(new URL('./data/capacity.json', import.meta.url), 'utf8')).events || {}; } catch {} // the Mac-read seed (scripts/capacity-seed.mjs), if any
+    try { const r = await fetch('https://raw.githubusercontent.com/sfosdal/here-core/soldout/capacity.json', { cache: 'no-store', signal: AbortSignal.timeout(30000) }); if (r.ok) seed = (await r.json()).events || {}; } catch {} // the Mac-read seed, beside the sold-out answers on here-core's `soldout` branch (its tools/soldout/run.sh runs scripts/capacity-seed.mjs)
     const c = await stampCapacity(merged, archived, { today, seed, userAgent: CITY.userAgent, fallbackFetch: chromeManifestFetch });
     console.log(`capacity: ${c.carried} carried forward, ${c.fetched} read from Ticketmaster, ${c.none} with no manifest, ${c.failed} failed, ${c.waiting} left for the next build${c.switched ? ' (plain reads blocked — read through cffi-fetch.py)' : ''}${c.blocked ? ' (rate-limited — stopped)' : ''}`);
   },
