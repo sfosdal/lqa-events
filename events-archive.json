@@ -11604,6 +11604,15 @@
    "type": "arts"
   },
   {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
    "venue": "Paramount Theatre",
    "title": "The Outsiders (Touring)",
    "date": "2026-11-27",
@@ -11638,6 +11647,275 @@
    "date": "2026-11-27",
    "time": "21:00:00",
    "url": "https://www.axs.com/events/1566275/dennett-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "Hockey Happy Hour",
+   "date": "2026-11-28",
+   "time": ""
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43760"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47940",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "10:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51745"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Screen Printing Open Session",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://link.dice.fm/Y66b4cc23545",
+   "type": "community",
+   "end": "16:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Ice Sculpting: Chan Kitburi",
+   "date": "2026-11-28",
+   "time": "12:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-ice-sculpting-chan-kitburi-x47986",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: The Twelve Tones of Christmas",
+   "date": "2026-11-28",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-the-twelve-tones-of-christmas",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-11-28",
+   "time": "12:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "15:34:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "RS 101: Intro to VERA's Recording Studio",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://link.dice.fm/E3e36c790d6d",
+   "type": "community",
+   "end": "15:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-11-28",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "15:01:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-11-28",
+   "time": "13:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "15:09:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-11-28-2026/event/0F0064FDB177993F",
+   "type": "arts",
+   "capacity": 3015,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:55:40.717Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51746"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-11-28",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47371",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: School of Rock Seattle",
+   "date": "2026-11-28",
+   "time": "14:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-school-of-rock-seattle",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Kraken Pregame in the Armory 26/27",
+   "date": "2026-11-28",
+   "time": "17:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27",
+   "free": true,
+   "watch": {
+    "tv": [
+     "SN",
+     "TVAS",
+     "Prime Video",
+     "KONG"
+    ]
+   }
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Jalen Ngonda: Doctrine of Love Tour w/ Brooke Combe",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "url": "https://calendar.thecrocodile.com/shows/jalen-ngonda-doctrine-of-love-tour-w-brooke-combe-28-nov",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-28",
+   "time": "18:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51747"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Edmonton Oilers",
+   "date": "2026-11-28",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-edmonton-oilers-seattle-washington-11-28-2026/event/0F0064C4A077A2BA",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "TVAS",
+     "Prime Video",
+     "KONG"
+    ]
+   },
+   "capacity": 16061,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-26T16:05:31.756Z",
+    "from": 110.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:28:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Preview Performance",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-11-28",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47372",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-11-28",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-11-28-2026/event/0F0064FDB17C9946",
+   "type": "arts",
+   "capacity": 3015,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:56:00.743Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Valentino Khan with Jake Shore",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1471585/valentino-khan-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "TVBOO with Doctor P, TwoPercent, Ozztin",
+   "date": "2026-11-28",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1541145/tvboo-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   }
  ]
 }
