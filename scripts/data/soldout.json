@@ -1,18 +1,7 @@
 {
- "generated": "2026-11-26T17:20:37.919Z",
+ "generated": "2026-11-29T21:05:35.930Z",
  "_": "scripts/soldout-check.mjs (a local run — Ticketmaster inventory as a real Chrome sees it, TicketWeb pages (TW… keys, the Crocodile) by plain fetch; committed by scripts/soldout-run.sh). status: available = box-office tickets on sale; soldout = only resale left; none = the inventory call and the page both showed nothing (not treated as sold out); presale = public sale not started; unknown = the page gave no answer; a none/unknown run keeps the last real answer, its own checked time, note says so.",
  "events": {
-  "TW14866603": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 39.92,
-   "note": "1 of 1 ticket type on sale, availability M, no count",
-   "name": "Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
-   "date": "2026-11-27",
-   "venue": "The Crocodile",
-   "checked": "2026-11-26T16:05:07.728Z"
-  },
   "TW14171594": {
    "status": "available",
    "primary": null,
@@ -22,7 +11,7 @@
    "name": "Buck Meek, Kisser",
    "date": "2026-12-02",
    "venue": "The Crocodile",
-   "checked": "2026-11-26T16:05:08.428Z"
+   "checked": "2026-11-29T20:39:43.475Z"
   },
   "TW14768543": {
    "status": "available",
@@ -33,7 +22,7 @@
    "name": "Mohanad Elshieky: Green Books",
    "date": "2026-12-17",
    "venue": "The Crocodile",
-   "checked": "2026-11-26T16:05:09.215Z"
+   "checked": "2026-11-29T20:39:44.313Z"
   },
   "TW15033413": {
    "status": "unknown",
@@ -41,7 +30,7 @@
    "name": "Book of Love",
    "date": "2027-02-20",
    "venue": "The Crocodile",
-   "checked": "2026-11-26T16:05:10.416Z"
+   "checked": "2026-11-29T20:39:45.801Z"
   },
   "TW14896893": {
    "status": "available",
@@ -52,18 +41,7 @@
    "name": "Death From Above 1979",
    "date": "2027-03-31",
    "venue": "The Crocodile",
-   "checked": "2026-11-26T16:05:11.206Z"
-  },
-  "0F0064C4A077A2BA": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 110.7,
-   "note": "40 resale listed on the page",
-   "name": "Seattle Kraken vs. Edmonton Oilers",
-   "date": "2026-11-28",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:05:31.756Z"
+   "checked": "2026-11-29T20:39:46.594Z"
   },
   "0F00650EA2EC8956": {
    "status": "available",
@@ -74,62 +52,62 @@
    "name": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
    "date": "2026-11-29",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:05:51.935Z"
+   "checked": "2026-11-29T20:40:07.137Z"
   },
   "0F00650EA29F88DC": {
    "status": "available",
    "primary": null,
    "resale": 0,
-   "fromPrimary": 10,
-   "note": "62 box-office listed on the page, no count",
+   "fromPrimary": 64,
+   "note": "38 box-office listed on the page, no count",
    "name": "Trans-Siberian Orchestra - The Ghosts Of Christmas Eve",
    "date": "2026-11-29",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:06:12.142Z"
+   "checked": "2026-11-29T20:40:27.218Z"
   },
   "0F0064C4A07DA2C0": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 43.05,
-   "note": "40 resale listed on the page",
+   "fromResale": 42.35,
+   "note": "28 resale listed on the page",
    "name": "Seattle Kraken vs. Dallas Stars",
    "date": "2026-12-01",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:06:32.321Z"
+   "checked": "2026-11-29T20:40:47.275Z"
   },
   "0F0064C4A082A2C8": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "38 box-office listed on the page, no count",
+   "fromResale": 49.2,
+   "note": "37 resale listed on the page",
    "name": "Seattle Kraken vs. Dallas Stars",
    "date": "2026-12-03",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:06:52.501Z"
+   "checked": "2026-11-29T20:41:07.518Z"
   },
   "0F00650D9D7768D8": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 99.3,
-   "note": "4 box-office listed on the page, no count",
+   "fromResale": 88.06,
+   "note": "32 resale listed on the page",
    "name": "Jonas Brothers: The Burning Up Tour All Over Again",
    "date": "2026-12-05",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:07:12.635Z"
+   "checked": "2026-11-29T20:41:27.562Z"
   },
   "0F0064C4A088A2D0": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "11 box-office listed on the page, no count",
+   "fromResale": 76.26,
+   "note": "32 resale listed on the page",
    "name": "Seattle Kraken vs. Buffalo Sabres",
    "date": "2026-12-06",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:07:32.778Z"
+   "checked": "2026-11-29T20:41:47.646Z"
   },
   "0F00649DD1062FF0": {
    "status": "soldout",
@@ -139,7 +117,7 @@
    "name": "Olivia Rodrigo: The Unraveled Tour",
    "date": "2026-12-07",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:07:37.262Z"
+   "checked": "2026-11-29T20:41:52.925Z"
   },
   "0F00649DE731624A": {
    "status": "soldout",
@@ -149,29 +127,29 @@
    "name": "Olivia Rodrigo: The Unraveled Tour",
    "date": "2026-12-08",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:07:42.897Z"
+   "checked": "2026-11-29T20:41:57.993Z"
   },
   "0F0064C4A08EA2DD": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "21 box-office listed on the page, no count",
+   "fromResale": 73.8,
+   "note": "30 resale listed on the page",
    "name": "Seattle Kraken vs. Washington Capitals",
    "date": "2026-12-10",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:08:03.083Z"
+   "checked": "2026-11-29T20:42:18.208Z"
   },
   "0F0064C4A094A2E8": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 101.99,
-   "note": "3 box-office listed on the page, no count",
+   "fromResale": 90.75,
+   "note": "37 resale listed on the page",
    "name": "Seattle Kraken vs. Nashville Predators",
    "date": "2026-12-12",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:08:23.301Z"
+   "checked": "2026-11-29T20:42:38.442Z"
   },
   "0F0064DD9FEB8A18": {
    "status": "available",
@@ -182,7 +160,7 @@
    "name": "Seattle Holiday Classic: SU v WSU and UW v Baylor",
    "date": "2026-12-19",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:08:43.463Z"
+   "checked": "2026-11-29T20:42:58.497Z"
   },
   "0F006537D6A8D07B": {
    "status": "available",
@@ -193,106 +171,106 @@
    "name": "Seattle Torrent vs. Vegas Vanguards",
    "date": "2026-12-20",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:09:03.504Z"
+   "checked": "2026-11-29T20:43:18.541Z"
   },
   "0F0064C4A099A2F2": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 126.19,
-   "note": "18 box-office listed on the page, no count",
+   "fromResale": 90.75,
+   "note": "39 resale listed on the page",
    "name": "Seattle Kraken vs. San Jose Sharks",
    "date": "2026-12-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:09:24.710Z"
+   "checked": "2026-11-29T20:43:38.774Z"
   },
   "0F00653DCD23C7D7": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 34.2,
-   "note": "30 box-office listed on the page, no count",
+   "note": "28 box-office listed on the page, no count",
    "name": "Seattle Torrent vs. Boston Fleet",
    "date": "2026-12-23",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:09:44.824Z"
+   "checked": "2026-11-29T20:43:58.926Z"
   },
   "0F00653DCD26C7DB": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 38.3,
-   "note": "39 box-office listed on the page, no count",
+   "note": "37 box-office listed on the page, no count",
    "name": "Seattle Torrent vs. Minnesota Frost",
    "date": "2026-12-27",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:10:05.000Z"
+   "checked": "2026-11-29T20:44:19.162Z"
   },
   "0F0064C4A09FA2FA": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 84.87,
-   "note": "40 resale listed on the page",
+   "fromResale": 90.75,
+   "note": "34 resale listed on the page",
    "name": "Seattle Kraken vs. Philadelphia Flyers",
    "date": "2026-12-29",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:10:25.115Z"
+   "checked": "2026-11-29T20:44:39.236Z"
   },
   "0F00653DCD29C7E2": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 38.3,
-   "note": "40 box-office listed on the page, no count",
+   "note": "38 box-office listed on the page, no count",
    "name": "Seattle Torrent vs. New York Sirens",
    "date": "2026-12-31",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:10:45.296Z"
+   "checked": "2026-11-29T20:44:59.465Z"
   },
   "0F0064C4A0A5A304": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 101.99,
-   "note": "1 box-office listed on the page, no count",
+   "fromResale": 84.7,
+   "note": "37 resale listed on the page",
    "name": "Seattle Kraken vs. New York Islanders",
    "date": "2027-01-02",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:11:05.470Z"
+   "checked": "2026-11-29T20:45:19.663Z"
   },
   "0F0064C4A0AAA30B": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 89.79,
-   "note": "40 resale listed on the page",
+   "fromResale": 84.7,
+   "note": "20 resale listed on the page",
    "name": "Seattle Kraken vs. Vancouver Canucks",
    "date": "2027-01-03",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:11:25.690Z"
+   "checked": "2026-11-29T20:45:39.840Z"
   },
   "0F0064C4A0B0A312": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 65.54,
-   "note": "13 box-office listed on the page, no count",
+   "fromResale": 48.4,
+   "note": "15 resale listed on the page",
    "name": "Seattle Kraken vs. Tampa Bay Lightning",
    "date": "2027-01-05",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:11:45.830Z"
+   "checked": "2026-11-29T20:46:00.039Z"
   },
   "0F00653DCD2CC7EA": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 40.9,
-   "note": "40 box-office listed on the page, no count",
+   "note": "36 box-office listed on the page, no count",
    "name": "Seattle Torrent vs. Ottawa Charge",
    "date": "2027-01-08",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:12:05.947Z"
+   "checked": "2026-11-29T20:46:20.109Z"
   },
   "0F00653DCD2EC7F2": {
    "status": "available",
@@ -303,14 +281,14 @@
    "name": "Seattle Torrent vs. Montréal Victoire",
    "date": "2027-01-10",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:12:25.962Z"
+   "checked": "2026-11-29T20:46:40.154Z"
   },
   "0F0064C4A0B6A31C": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 65.54,
-   "note": "6 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Florida Panthers",
    "date": "2027-01-12",
    "venue": "Climate Pledge Arena",
@@ -325,25 +303,25 @@
    "name": "Seattle Torrent vs. Hamilton Havoc",
    "date": "2027-01-14",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:13:37.184Z"
+   "checked": "2026-11-29T20:47:20.227Z"
   },
   "0F0064C4A0BDA322": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 99.63,
-   "note": "40 resale listed on the page",
+   "fromResale": 109.47,
+   "note": "16 resale listed on the page",
    "name": "Seattle Kraken vs. San Jose Sharks",
    "date": "2027-01-16",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:13:57.237Z"
+   "checked": "2026-11-29T20:47:40.466Z"
   },
   "0F0064C4A007A195": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 89.84,
-   "note": "39 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Columbus Blue Jackets",
    "date": "2027-01-18",
    "venue": "Climate Pledge Arena",
@@ -358,18 +336,18 @@
    "name": "Limited Edition Rivals Replica Game Ball From Spalding®",
    "date": "2027-01-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:14:19.143Z"
+   "checked": "2026-11-29T20:48:03.092Z"
   },
   "0F006529C189C484": {
    "status": "available",
-   "primary": 142,
+   "primary": 140,
    "resale": 0,
    "fromPrimary": 60,
    "fromResale": null,
    "name": "Ultimate Fan Pass: 30-min Exclusive On-court Access From 5:30pm-6:00pm",
    "date": "2027-01-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:14:20.774Z"
+   "checked": "2026-11-29T20:48:06.188Z"
   },
   "0F006529BE5FBF5F": {
    "status": "available",
@@ -380,7 +358,7 @@
    "name": "MVP Court Pass (check In By 6:30pm)",
    "date": "2027-01-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:14:23.118Z"
+   "checked": "2026-11-29T20:48:08.299Z"
   },
   "0F006528C6C4C6E8": {
    "status": "available",
@@ -395,48 +373,47 @@
   },
   "0F006537EA25EB2C": {
    "status": "available",
-   "primary": 4764,
+   "primary": 4739,
    "resale": 0,
    "fromPrimary": 10,
    "fromResale": null,
    "name": "Harlem Globetrotters - CPA Club Fee",
    "date": "2027-01-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:14:45.043Z"
+   "checked": "2026-11-29T20:48:31.020Z"
   },
   "0F0064AEAA9AA408": {
    "status": "available",
-   "primary": 3331,
-   "resale": 678,
+   "primary": 3430,
+   "resale": 674,
    "fromPrimary": 59.5,
-   "fromResale": 25,
+   "fromResale": 19,
    "name": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
    "date": "2027-01-26",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:32:52.367Z",
-   "note": "kept from 2026-11-21: this run unknown (no inventory call)"
+   "checked": "2026-11-29T20:48:33.888Z"
   },
   "0F0064BBF94F49AA": {
    "status": "available",
-   "primary": 3127,
-   "resale": 674,
+   "primary": 3123,
+   "resale": 675,
    "fromPrimary": 59.5,
    "fromResale": 20,
    "name": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
    "date": "2027-01-27",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:15:07.923Z"
+   "checked": "2026-11-29T20:48:37.130Z"
   },
   "0F0064BBF95C49C8": {
    "status": "available",
-   "primary": 742,
+   "primary": 729,
    "resale": 664,
    "fromPrimary": 79.5,
    "fromResale": 46,
    "name": "Gracie Abrams: The Look at My Life Tour presented by Capital One",
    "date": "2027-01-29",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:15:10.144Z"
+   "checked": "2026-11-29T20:48:40.168Z"
   },
   "0F006531BB8DC2EC": {
    "status": "available",
@@ -447,14 +424,14 @@
    "name": "Battle In Seattle: Gonzaga vs. Oregon",
    "date": "2027-01-30",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:15:30.333Z"
+   "checked": "2026-11-29T20:49:00.361Z"
   },
   "0F0064C4A0C3A335": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 95.04,
-   "note": "3 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. New Jersey Devils",
    "date": "2027-01-31",
    "venue": "Climate Pledge Arena",
@@ -465,7 +442,7 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 77.25,
-   "note": "22 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "WWE Monday Night RAW",
    "date": "2027-02-01",
    "venue": "Climate Pledge Arena",
@@ -476,7 +453,7 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 101.99,
-   "note": "12 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Montreal Canadiens",
    "date": "2027-02-03",
    "venue": "Climate Pledge Arena",
@@ -487,7 +464,7 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 37.25,
-   "note": "37 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Torrent vs. Vancouver Goldeneyes",
    "date": "2027-02-04",
    "venue": "Climate Pledge Arena",
@@ -498,51 +475,51 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 89.5,
-   "note": "kept from 2026-11-21: this run unknown (no inventory call)",
+   "note": "40 box-office listed on the page, no count",
    "name": "Don Omar \"The Last King World Tour\"",
    "date": "2027-02-07",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:34:58.283Z"
+   "checked": "2026-11-29T20:50:40.752Z"
   },
   "0F00653DCD37C803": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 41.9,
-   "note": "kept from 2026-11-12: this run unknown (no inventory call)",
+   "note": "39 box-office listed on the page, no count",
    "name": "Seattle Torrent vs. Detroit Clutch",
    "date": "2027-02-13",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-12T18:17:09.824Z"
+   "checked": "2026-11-29T20:51:00.797Z"
   },
   "0F0064C4A0D0A352": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 131.34,
-   "note": "40 box-office listed on the page, no count",
+   "fromResale": 87.12,
+   "note": "7 resale listed on the page",
    "name": "Seattle Kraken vs. St. Louis Blues",
    "date": "2027-02-13",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:17:51.207Z"
+   "checked": "2026-11-29T20:51:20.953Z"
   },
   "0F0064C4A0D5A35B": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 155.54,
-   "note": "40 box-office listed on the page, no count",
+   "fromResale": 120.54,
+   "note": "10 resale listed on the page",
    "name": "Seattle Kraken vs. Pittsburgh Penguins",
    "date": "2027-02-15",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:18:11.273Z"
+   "checked": "2026-11-29T20:51:41.001Z"
   },
   "0F0064C4A0DBA369": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 65.54,
-   "note": "39 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Ottawa Senators",
    "date": "2027-02-17",
    "venue": "Climate Pledge Arena",
@@ -560,15 +537,15 @@
    "checked": "2026-11-12T23:24:42.983Z"
   },
   "0F0064C4A013A1BA": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 101.99,
-   "note": "kept from 2026-11-12: this run unknown (no inventory call)",
+   "fromResale": 77.49,
+   "note": "33 resale listed on the page",
    "name": "Seattle Kraken vs. Winnipeg Jets",
    "date": "2027-02-27",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-12T23:25:03.002Z"
+   "checked": "2026-11-29T20:52:41.286Z"
   },
   "0F00653DCD3AC80D": {
    "status": "available",
@@ -579,14 +556,14 @@
    "name": "Seattle Torrent vs. Vegas Vanguards",
    "date": "2027-02-28",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:19:31.842Z"
+   "checked": "2026-11-29T20:53:01.370Z"
   },
   "0F0064C4A019A1C3": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
    "fromResale": 62.73,
-   "note": "40 resale listed on the page",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Los Angeles Kings",
    "date": "2027-03-11",
    "venue": "Climate Pledge Arena",
@@ -597,7 +574,7 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 155.54,
-   "note": "11 box-office listed on the page, no count",
+   "note": "kept from 2026-11-26: this run unknown (no inventory call)",
    "name": "Seattle Kraken vs. Edmonton Oilers",
    "date": "2027-03-13",
    "venue": "Climate Pledge Arena",
@@ -607,215 +584,107 @@
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 53.24,
-   "note": "40 resale listed on the page",
+   "fromResale": 54.12,
+   "note": "27 resale listed on the page",
    "name": "Seattle Kraken vs. St. Louis Blues",
    "date": "2027-03-15",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:20:32.223Z"
+   "checked": "2026-11-29T20:54:01.583Z"
   },
   "0F0064C4A066A29F": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 155.54,
-   "note": "kept from 2026-11-21: this run unknown (no answer in 90 s)",
+   "fromResale": 107.69,
+   "note": "1 resale listed on the page",
    "name": "Seattle Kraken vs. Colorado Avalanche",
    "date": "2027-03-19",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:43:02.806Z"
+   "checked": "2026-11-29T20:54:21.692Z"
   },
   "0F0064C4A0E7A37D": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 101.99,
-   "note": "22 box-office listed on the page, no count",
+   "fromResale": 81.07,
+   "note": "2 resale listed on the page",
    "name": "Seattle Kraken vs. Los Angeles Kings",
    "date": "2027-03-21",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:30:37.540Z"
+   "checked": "2026-11-29T20:54:41.725Z"
   },
   "0F006541D298D33B": {
    "status": "available",
    "primary": null,
    "resale": 0,
-   "fromPrimary": 109.1,
-   "note": "26 box-office listed on the page, no count",
+   "fromPrimary": 123.05,
+   "note": "33 box-office listed on the page, no count",
    "name": "Dancing with the Stars: Live! - 2027 Tour",
    "date": "2027-03-22",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-26T16:30:57.615Z"
+   "checked": "2026-11-29T20:55:01.858Z"
   },
   "0F0064C4A0ECA388": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "kept from 2026-11-21: this run unknown (no answer in 90 s)",
+   "fromResale": 81.18,
+   "note": "20 resale listed on the page",
    "name": "Seattle Kraken vs. Vegas Golden Knights",
    "date": "2027-03-23",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:44:03.243Z"
+   "checked": "2026-11-29T20:55:21.936Z"
   },
   "0F00653DE1E2F0DB": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 50.15,
-   "note": "kept from 2026-11-21: this run unknown (no answer in 90 s)",
+   "note": "28 box-office listed on the page, no count",
    "name": "Greta Van Fleet - Into The Beginning",
    "date": "2027-03-24",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:44:23.325Z"
+   "checked": "2026-11-29T20:55:42.163Z"
   },
   "0F0064C4A0F3A396": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 65.54,
-   "note": "kept from 2026-11-21: this run unknown (no answer in 90 s)",
-   "name": "Seattle Kraken vs. Anaheim Ducks",
-   "date": "2027-03-25",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:44:43.581Z"
-  },
-  "0F006183A46A0D87": {
-   "status": "presale",
-   "name": "Christine D'Clario - La Novia Tour ",
-   "date": "2027-01-30",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006383E1719405": {
-   "status": "presale",
-   "name": "The Bald and the Beautiful LIVE: Very Bald, Very Beautiful",
-   "date": "2027-02-20",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C7499A36": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-01",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C74F9A46": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-02",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C7549A5B": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-03",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C7599A63": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-04",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C75E9A6A": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-05",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C7649A7C": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-05",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C7699A86": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-06",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006572C76F9A91": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-06",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F006478B4C99497": {
-   "status": "presale",
-   "name": "Dermot Kennedy: The Weight of the Woods Tour",
-   "date": "2027-09-17",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "090064EA31098B51": {
-   "status": "presale",
-   "name": "Anaheim Ducks v Seattle Kraken",
-   "date": "2026-12-04",
-   "venue": "Honda Center",
-   "club": "kraken",
-   "away": true,
-   "checked": "2026-11-26T17:20:37.919Z"
-  },
-  "0F0064C4A06BA2A4": {
-   "status": "available",
-   "primary": null,
-   "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "8 box-office listed on the page, no count",
-   "name": "Seattle Kraken vs. Anaheim Ducks",
-   "date": "2026-11-23",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:23:24.988Z"
-  },
-  "0F0064C4A071A2AD": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 97.17,
-   "note": "40 resale listed on the page",
-   "name": "Seattle Kraken vs. Chicago Blackhawks",
-   "date": "2026-11-25",
+   "fromResale": 60.5,
+   "note": "11 resale listed on the page",
+   "name": "Seattle Kraken vs. Anaheim Ducks",
+   "date": "2027-03-25",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:23:45.115Z"
+   "checked": "2026-11-29T20:56:02.167Z"
   },
   "0F00653DD76CDC06": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 77.25,
-   "note": "23 box-office listed on the page, no count",
+   "note": "21 box-office listed on the page, no count",
    "name": "Staind: Break The Cycle 25th Anniversary Tour",
    "date": "2027-03-27",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:45:03.615Z"
+   "checked": "2026-11-29T20:56:22.320Z"
   },
   "0F0064C4A0F9A39D": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 89.84,
-   "note": "18 box-office listed on the page, no count",
+   "fromResale": 68.88,
+   "note": "3 resale listed on the page",
    "name": "Seattle Kraken vs. Utah Mammoth",
    "date": "2027-03-30",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:45:23.628Z"
+   "checked": "2026-11-29T20:56:42.343Z"
   },
   "0F00653DCD3DC81A": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 37.25,
-   "note": "37 box-office listed on the page, no count",
+   "note": "kept from 2026-11-21: this run unknown (no inventory call)",
    "name": "Seattle Torrent vs. Toronto Sceptres",
    "date": "2027-03-31",
    "venue": "Climate Pledge Arena",
@@ -826,29 +695,29 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 85.5,
-   "note": "33 box-office listed on the page, no count",
+   "note": "34 box-office listed on the page, no count",
    "name": "Riley Green: That's Just Me Tour",
    "date": "2027-04-02",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:46:03.724Z"
+   "checked": "2026-11-29T20:57:22.580Z"
   },
   "0F0064C4A0FFA3A7": {
-   "status": "available",
-   "primary": null,
+   "status": "soldout",
+   "primary": 0,
    "resale": 0,
-   "fromPrimary": 101.99,
-   "note": "25 box-office listed on the page, no count",
+   "fromResale": 83.49,
+   "note": "2 resale listed on the page",
    "name": "Seattle Kraken vs. Winnipeg Jets",
    "date": "2027-04-03",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:46:23.793Z"
+   "checked": "2026-11-29T20:57:42.616Z"
   },
   "0F006564C16194A1": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 70.4,
-   "note": "23 box-office listed on the page, no count",
+   "note": "kept from 2026-11-21: this run unknown (no inventory call)",
    "name": "FEID - FERXXO - THE GREEN STAR Tour 2027",
    "date": "2027-04-04",
    "venue": "Climate Pledge Arena",
@@ -859,7 +728,7 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 38.3,
-   "note": "35 box-office listed on the page, no count",
+   "note": "kept from 2026-11-21: this run unknown (no inventory call)",
    "name": "Seattle Torrent vs. Vancouver Goldeneyes",
    "date": "2027-04-06",
    "venue": "Climate Pledge Arena",
@@ -870,11 +739,11 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 144.7,
-   "note": "7 box-office listed on the page, no count",
+   "note": "5 box-office listed on the page, no count",
    "name": "HANS ZIMMER LIVE - THE NEXT LEVEL",
    "date": "2027-04-09",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:47:24.469Z"
+   "checked": "2026-11-29T20:58:43.280Z"
   },
   "0F006542F75B398E": {
    "status": "available",
@@ -885,7 +754,7 @@
    "name": "Nickelback: Everything Under The Sun Tour",
    "date": "2027-04-10",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:47:44.679Z"
+   "checked": "2026-11-29T20:59:03.329Z"
   },
   "0F00653DCD43C82D": {
    "status": "available",
@@ -900,47 +769,47 @@
   },
   "0F006554AA2D7170": {
    "status": "available",
-   "primary": 3159,
-   "resale": 198,
+   "primary": 3029,
+   "resale": 180,
    "fromPrimary": 39.5,
    "fromResale": 67,
    "name": "Queens of The Stone Age - PERFECTH WORLD TOUR",
    "date": "2027-05-07",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:48:07.975Z"
+   "checked": "2026-11-29T20:59:27.246Z"
   },
   "0F00654293525E5F": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 94.2,
-   "note": "kept from 2026-11-12: this run unknown (no inventory call)",
+   "note": "24 box-office listed on the page, no count",
    "name": "Def Leppard and Goo Goo Dolls  ",
    "date": "2027-05-09",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-12T23:31:33.291Z"
+   "checked": "2026-11-29T20:59:47.523Z"
   },
   "0F00656DC4109AB2": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 84.75,
-   "note": "30 box-office listed on the page, no count",
+   "note": "33 box-office listed on the page, no count",
    "name": "Jhené Aiko Presents: Ark to Agartha - A Westside Whimsy Experience",
    "date": "2027-05-13",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:48:48.345Z"
+   "checked": "2026-11-29T21:00:07.589Z"
   },
   "0F0065499FD7760A": {
    "status": "soldout",
    "primary": 0,
    "resale": 0,
-   "fromResale": 266.8,
-   "note": "kept from 2026-11-12: this run unknown (no inventory call)",
+   "fromResale": 309.35,
+   "note": "40 resale listed on the page",
    "name": "Calvin Harris - North America Tour",
    "date": "2027-05-14",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-12T23:31:53.322Z"
+   "checked": "2026-11-29T21:00:27.675Z"
   },
   "0F0065540E4935CE": {
    "status": "soldout",
@@ -970,11 +839,11 @@
    "primary": null,
    "resale": 0,
    "fromPrimary": 62.35,
-   "note": "kept from 2026-11-12: this run unknown (no inventory call)",
+   "note": "24 box-office listed on the page, no count",
    "name": "A Perfect Circle with special guest The Cult",
    "date": "2027-05-30",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-12T23:32:35.450Z"
+   "checked": "2026-11-29T21:01:28.065Z"
   },
   "0F00653207A196E3": {
    "status": "available",
@@ -985,18 +854,18 @@
    "name": "Lizzy McAlpine: The Over Country Tour",
    "date": "2027-07-17",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:50:29.057Z"
+   "checked": "2026-11-29T21:01:48.300Z"
   },
   "0F006546BF749849": {
    "status": "available",
    "primary": null,
    "resale": 0,
    "fromPrimary": 76.6,
-   "note": "37 box-office listed on the page, no count",
+   "note": "14 box-office listed on the page, no count",
    "name": "Leon Bridges Presents: The Happiness Anytime Tour",
    "date": "2027-08-13",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:50:49.202Z"
+   "checked": "2026-11-29T21:02:08.435Z"
   },
   "0F006562C4887F64": {
    "status": "available",
@@ -1007,7 +876,267 @@
    "name": "Kings of Leon",
    "date": "2027-09-15",
    "venue": "Climate Pledge Arena",
-   "checked": "2026-11-21T00:51:09.251Z"
+   "checked": "2026-11-29T21:02:28.680Z"
+  },
+  "0F006563E7969E7F": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Boston Red Sox",
+   "date": "2027-03-24",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:02:48.771Z"
+  },
+  "0F006563E79F9E8B": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Boston Red Sox",
+   "date": "2027-03-26",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:03:08.803Z"
+  },
+  "0F006557E0DEF63C": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-26",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:03:14.713Z"
+  },
+  "0F006563E7A69E96": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Boston Red Sox",
+   "date": "2027-03-27",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:03:34.927Z"
+  },
+  "0F006557E0E3F643": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-27",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:03:39.458Z"
+  },
+  "0F006563E7AD9E9C": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Boston Red Sox",
+   "date": "2027-03-28",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:03:59.576Z"
+  },
+  "0F006557E0E7F64A": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-28",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:04:05.623Z"
+  },
+  "0F006563E7B39E9F": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Texas Rangers",
+   "date": "2027-03-29",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:04:25.632Z"
+  },
+  "0F006557E0ECF651": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-29",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:04:28.594Z"
+  },
+  "0F006563E7BB9EA5": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Texas Rangers",
+   "date": "2027-03-30",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:04:48.836Z"
+  },
+  "0F006557E0F1F65C": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-30",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:04:52.367Z"
+  },
+  "0F006563E7C19EAD": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Texas Rangers",
+   "date": "2027-03-31",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:05:12.572Z"
+  },
+  "0F006557E0F6F663": {
+   "status": "available",
+   "primary": 80,
+   "resale": 0,
+   "fromPrimary": 45,
+   "fromResale": null,
+   "name": "Seattle Mariners Gameday/Pregame Tours",
+   "date": "2027-03-31",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:05:15.821Z"
+  },
+  "0F006563E7C89EB8": {
+   "status": "unknown",
+   "note": "no inventory call",
+   "name": "Seattle Mariners vs. Colorado Rockies",
+   "date": "2027-04-09",
+   "venue": "T-Mobile Park",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006183A46A0D87": {
+   "status": "presale",
+   "name": "Christine D'Clario - La Novia Tour ",
+   "date": "2027-01-30",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006383E1719405": {
+   "status": "presale",
+   "name": "The Bald and the Beautiful LIVE: Very Bald, Very Beautiful",
+   "date": "2027-02-20",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C7499A36": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-01",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C74F9A46": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-02",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C7549A5B": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-03",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C7599A63": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-04",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C75E9A6A": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-05",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C7649A7C": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-05",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C7699A86": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-06",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006572C76F9A91": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-06",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "0F006478B4C99497": {
+   "status": "presale",
+   "name": "Dermot Kennedy: The Weight of the Woods Tour",
+   "date": "2027-09-17",
+   "venue": "Paramount Theatre",
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "090064EA31098B51": {
+   "status": "presale",
+   "name": "Anaheim Ducks v Seattle Kraken",
+   "date": "2026-12-04",
+   "venue": "Honda Center",
+   "club": "kraken",
+   "away": true,
+   "checked": "2026-11-29T21:05:35.929Z"
+  },
+  "TW14866603": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 39.92,
+   "note": "1 of 1 ticket type on sale, availability M, no count",
+   "name": "Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
+   "date": "2026-11-27",
+   "venue": "The Crocodile",
+   "checked": "2026-11-26T16:05:07.728Z"
+  },
+  "0F0064C4A077A2BA": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 110.7,
+   "note": "40 resale listed on the page",
+   "name": "Seattle Kraken vs. Edmonton Oilers",
+   "date": "2026-11-28",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-26T16:05:31.756Z"
+  },
+  "0F0064C4A06BA2A4": {
+   "status": "available",
+   "primary": null,
+   "resale": 0,
+   "fromPrimary": 89.84,
+   "note": "8 box-office listed on the page, no count",
+   "name": "Seattle Kraken vs. Anaheim Ducks",
+   "date": "2026-11-23",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-21T00:23:24.988Z"
+  },
+  "0F0064C4A071A2AD": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 97.17,
+   "note": "40 resale listed on the page",
+   "name": "Seattle Kraken vs. Chicago Blackhawks",
+   "date": "2026-11-25",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-21T00:23:45.115Z"
   },
   "0F006562C8D9835E": {
    "status": "available",
@@ -1404,104 +1533,6 @@
    "date": "2026-12-26",
    "venue": "Paramount Theatre",
    "checked": "2026-11-14T18:40:21.370Z"
-  },
-  "0F006563E7969E7F": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Boston Red Sox",
-   "date": "2027-03-25",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E79F9E8B": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Boston Red Sox",
-   "date": "2027-03-26",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0DEF63C": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-26",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7A69E96": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Boston Red Sox",
-   "date": "2027-03-27",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0E3F643": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-27",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7AD9E9C": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Boston Red Sox",
-   "date": "2027-03-28",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0E7F64A": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-28",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7B39E9F": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Texas Rangers",
-   "date": "2027-03-29",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0ECF651": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-29",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7BB9EA5": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Texas Rangers",
-   "date": "2027-03-30",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0F1F65C": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-30",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7C19EAD": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Texas Rangers",
-   "date": "2027-03-31",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006557E0F6F663": {
-   "status": "presale",
-   "name": "Seattle Mariners Gameday/Pregame Tours",
-   "date": "2027-03-31",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
-  },
-  "0F006563E7C89EB8": {
-   "status": "presale",
-   "name": "Seattle Mariners vs. Colorado Rockies",
-   "date": "2027-04-09",
-   "venue": "T-Mobile Park",
-   "checked": "2026-11-21T01:10:59.971Z"
   },
   "0F006557E0FAF66F": {
    "status": "presale",
