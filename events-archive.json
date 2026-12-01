@@ -12136,6 +12136,15 @@
    "type": "arts"
   },
   {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-11-29",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
    "venue": "Showbox at the Market",
    "title": "Wolf Parade",
    "date": "2026-11-29",
@@ -12148,6 +12157,83 @@
    "date": "2026-11-29",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1599113/neurosis-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-11-30",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47942",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-11-30",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-11-30",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-11-30",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "18:09:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-11-30",
+   "time": "16:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:41:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Stage Combat: Intro to Sword Fighting",
+   "date": "2026-11-30",
+   "time": "17:00:00",
+   "url": "https://www.seattlerep.org/events/special-events/stage-combat-intro-to-sword-fighting",
+   "type": "arts"
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "Guess What? Trivia!",
+   "date": "2026-11-30",
+   "time": "19:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-11-30",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:13:00"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Night Lovell with 1nonly",
+   "date": "2026-11-30",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1632098/night-lovell-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+   "status": "cancelled",
+   "statusSince": "2026-10-27T17:17:54.640Z"
   }
  ]
 }
