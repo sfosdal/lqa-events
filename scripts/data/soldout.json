@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:05:35.930Z",
+ "generated": "2026-12-01T12:48:16.386Z",
  "_": "scripts/soldout-check.mjs (a local run — Ticketmaster inventory as a real Chrome sees it, TicketWeb pages (TW… keys, the Crocodile) by plain fetch; committed by scripts/soldout-run.sh). status: available = box-office tickets on sale; soldout = only resale left; none = the inventory call and the page both showed nothing (not treated as sold out); presale = public sale not started; unknown = the page gave no answer; a none/unknown run keeps the last real answer, its own checked time, note says so.",
  "events": {
   "TW14171594": {
@@ -11,7 +11,7 @@
    "name": "Buck Meek, Kisser",
    "date": "2026-12-02",
    "venue": "The Crocodile",
-   "checked": "2026-11-29T20:39:43.475Z"
+   "checked": "2026-12-01T11:50:52.117Z"
   },
   "TW14768543": {
    "status": "available",
@@ -22,7 +22,7 @@
    "name": "Mohanad Elshieky: Green Books",
    "date": "2026-12-17",
    "venue": "The Crocodile",
-   "checked": "2026-11-29T20:39:44.313Z"
+   "checked": "2026-12-01T11:50:53.237Z"
   },
   "TW15033413": {
    "status": "unknown",
@@ -30,7 +30,7 @@
    "name": "Book of Love",
    "date": "2027-02-20",
    "venue": "The Crocodile",
-   "checked": "2026-11-29T20:39:45.801Z"
+   "checked": "2026-12-01T11:59:11.052Z"
   },
   "TW14896893": {
    "status": "available",
@@ -41,7 +41,126 @@
    "name": "Death From Above 1979",
    "date": "2027-03-31",
    "venue": "The Crocodile",
-   "checked": "2026-11-29T20:39:46.594Z"
+   "checked": "2026-12-01T11:59:11.839Z"
+  },
+  "0F0064C4A07DA2C0": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 42.35,
+   "note": "kept from 2026-11-29: this run unknown (no answer in 90 s)",
+   "name": "Seattle Kraken vs. Dallas Stars",
+   "date": "2026-12-01",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-29T20:40:47.275Z"
+  },
+  "0F0064C4A082A2C8": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 49.2,
+   "note": "kept from 2026-11-29: this run unknown (no answer in 90 s)",
+   "name": "Seattle Kraken vs. Dallas Stars",
+   "date": "2026-12-03",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-29T20:41:07.518Z"
+  },
+  "0F00650D9D7768D8": {
+   "status": "soldout",
+   "primary": 0,
+   "resale": 0,
+   "fromResale": 88.06,
+   "note": "kept from 2026-11-29: this run unknown (no answer in 90 s)",
+   "name": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-12-05",
+   "venue": "Climate Pledge Arena",
+   "checked": "2026-11-29T20:41:27.562Z"
+  },
+  "0F006183A46A0D87": {
+   "status": "presale",
+   "name": "Christine D'Clario - La Novia Tour ",
+   "date": "2027-01-30",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006383E1719405": {
+   "status": "presale",
+   "name": "The Bald and the Beautiful LIVE: Very Bald, Very Beautiful",
+   "date": "2027-02-20",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C7499A36": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-01",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C74F9A46": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-02",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C7549A5B": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-03",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C7599A63": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-04",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C75E9A6A": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-05",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C7649A7C": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-05",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C7699A86": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-06",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006572C76F9A91": {
+   "status": "presale",
+   "name": "The Sound of Music (Touring)",
+   "date": "2027-06-06",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "0F006478B4C99497": {
+   "status": "presale",
+   "name": "Dermot Kennedy: The Weight of the Woods Tour",
+   "date": "2027-09-17",
+   "venue": "Paramount Theatre",
+   "checked": "2026-12-01T12:48:16.386Z"
+  },
+  "090064EA31098B51": {
+   "status": "presale",
+   "name": "Anaheim Ducks v Seattle Kraken",
+   "date": "2026-12-04",
+   "venue": "Honda Center",
+   "club": "kraken",
+   "away": true,
+   "checked": "2026-12-01T12:48:16.386Z"
   },
   "0F00650EA2EC8956": {
    "status": "available",
@@ -64,39 +183,6 @@
    "date": "2026-11-29",
    "venue": "Climate Pledge Arena",
    "checked": "2026-11-29T20:40:27.218Z"
-  },
-  "0F0064C4A07DA2C0": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 42.35,
-   "note": "28 resale listed on the page",
-   "name": "Seattle Kraken vs. Dallas Stars",
-   "date": "2026-12-01",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-29T20:40:47.275Z"
-  },
-  "0F0064C4A082A2C8": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 49.2,
-   "note": "37 resale listed on the page",
-   "name": "Seattle Kraken vs. Dallas Stars",
-   "date": "2026-12-03",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-29T20:41:07.518Z"
-  },
-  "0F00650D9D7768D8": {
-   "status": "soldout",
-   "primary": 0,
-   "resale": 0,
-   "fromResale": 88.06,
-   "note": "32 resale listed on the page",
-   "name": "Jonas Brothers: The Burning Up Tour All Over Again",
-   "date": "2026-12-05",
-   "venue": "Climate Pledge Arena",
-   "checked": "2026-11-29T20:41:27.562Z"
   },
   "0F0064C4A088A2D0": {
    "status": "soldout",
@@ -1006,92 +1092,6 @@
    "name": "Seattle Mariners vs. Colorado Rockies",
    "date": "2027-04-09",
    "venue": "T-Mobile Park",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006183A46A0D87": {
-   "status": "presale",
-   "name": "Christine D'Clario - La Novia Tour ",
-   "date": "2027-01-30",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006383E1719405": {
-   "status": "presale",
-   "name": "The Bald and the Beautiful LIVE: Very Bald, Very Beautiful",
-   "date": "2027-02-20",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C7499A36": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-01",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C74F9A46": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-02",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C7549A5B": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-03",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C7599A63": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-04",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C75E9A6A": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-05",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C7649A7C": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-05",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C7699A86": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-06",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006572C76F9A91": {
-   "status": "presale",
-   "name": "The Sound of Music (Touring)",
-   "date": "2027-06-06",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "0F006478B4C99497": {
-   "status": "presale",
-   "name": "Dermot Kennedy: The Weight of the Woods Tour",
-   "date": "2027-09-17",
-   "venue": "Paramount Theatre",
-   "checked": "2026-11-29T21:05:35.929Z"
-  },
-  "090064EA31098B51": {
-   "status": "presale",
-   "name": "Anaheim Ducks v Seattle Kraken",
-   "date": "2026-12-04",
-   "venue": "Honda Center",
-   "club": "kraken",
-   "away": true,
    "checked": "2026-11-29T21:05:35.929Z"
   },
   "TW14866603": {
