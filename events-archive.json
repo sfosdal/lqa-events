@@ -12234,6 +12234,135 @@
    "url": "https://www.axs.com/events/1632098/night-lovell-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
    "status": "cancelled",
    "statusSince": "2026-10-27T17:17:54.640Z"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "Urban League of Metropolitan Seattle - 25th Annual Breakfast",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://seattlecc.com/upcoming-events/?eventid=37941",
+   "type": "community",
+   "building": "Summit Building"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-01",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47943",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-01",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-01",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43763"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-01",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "18:09:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-01",
+   "time": "16:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:38:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "LS 201: Small PA Mixing",
+   "date": "2026-12-01",
+   "time": "18:00:00",
+   "url": "https://link.dice.fm/ef440a1d3e12",
+   "type": "community",
+   "end": "20:00:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Dallas Stars",
+   "date": "2026-12-01",
+   "time": "18:40:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-dallas-stars-seattle-washington-12-01-2026/event/0F0064C4A07DA2C0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Prime Video",
+     "KONG"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-29T20:40:47.275Z",
+    "from": 42.35
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-01-2026/event/0F0064FDB18C9969",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:57:01.176Z",
+    "from": 67.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Oldest Person in the World",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-oldest-person-in-the-world",
+   "movie": true,
+   "end": "20:52:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Preview Performance",
+   "date": "2026-12-01",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-01",
+   "time": "19:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:46:00"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Yung Gravy with Terror Reid, holottacheese",
+   "date": "2026-12-01",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1580827/yung-gravy-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   }
  ]
 }
