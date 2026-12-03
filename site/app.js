@@ -278,8 +278,6 @@
       venuesOff: function () { return state.venues.slice(); }, typesOff: TYPE_LIST.map(function (t) { return t.key; }), teamsOff: true, holidays: false },
     { key: 'neighborhood', label: 'Neighborhood', title: CITY.words.presetNeighborhood,
       venuesOff: function () { return DEFAULT_VENUES_OFF.concat(state.venues.filter(function (v) { return venueArea(v) === 'town' && DEFAULT_VENUES_OFF.indexOf(v) < 0; })); }, typesOff: cityTypes(['movie']) },
-    { key: 'big', label: 'Capacity > 2K', title: CITY.words.presetBig,
-      venuesOff: function () { return state.venues.filter(function (v) { return (VENUE_CAPACITY[v] || 0) < BIG_NIGHT_SEATS; }); }, typesOff: cityTypes(['bar']) },
     { key: 'near', label: 'Big Nights Near Me', title: CITY.words.presetNear || 'The big venues closest to you — your browser asks where you are',
       needs: function () { return !!nearVenues; },
       venuesOff: function () { return state.venues.filter(function (v) { return !nearVenues || nearVenues.indexOf(v) < 0; }); }, typesOff: cityTypes(['bar']) },
@@ -292,9 +290,8 @@
   function venuePool() { return state.venues.length ? state.venues : Object.keys(CITY.venues).filter(function (v) { return CITY.venues[v].type !== 'bar'; }); }
   function bigHere(v) { return v !== CITY.groundsVenue && (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }
   function parkingVenue(v) { return bigHere(v) && venueArea(v) !== 'town'; }
-  function crowdVenue(v) { return bigHere(v) && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v]); }
+  function crowdVenue(v) { return bigHere(v) && (CITY.venues[v] || {}).type !== 'expo' && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v]); }
   var HOME = PRESETS.filter(function (p) { return p.key === (CITY.defaultPreset || 'default'); })[0] || PRESETS[0];
-  var PRESET_CROWDS = PRESETS.filter(function (p) { return p.key === 'crowds'; })[0];
   var BIG_VENUES = Object.keys(CITY.venues).filter(function (v) { return (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; });
   var BIG_PLACED = BIG_VENUES.filter(function (v) { return CITY.venues[v].geo; });
   var SMALL_COUNT = Object.keys(CITY.venues).length - BIG_VENUES.length;
@@ -369,10 +366,9 @@
     });
   }
   function syncPresets() {
-    var nearOn = presetMatches(PRESET_NEAR), crowdsOn = presetMatches(PRESET_CROWDS);
     document.querySelectorAll('.fp-preset').forEach(function (b) {
       var p = PRESETS.filter(function (x) { return x.key === b.dataset.preset; })[0];
-      var on = !!p && presetMatches(p) && !((nearOn || crowdsOn) && p.key === 'big');
+      var on = !!p && presetMatches(p);
       b.classList.toggle('is-on', on);
       b.setAttribute('aria-pressed', String(on));
     });
