@@ -269,6 +269,10 @@
   var PRESETS = [
     { key: 'default', label: 'Default', title: CITY.words.presetDefault,
       venuesOff: function () { return DEFAULT_VENUES_OFF.slice(); }, typesOff: cityTypes(['movie']), holidays: false },
+    { key: 'crowds', label: 'Big Crowds', title: CITY.words.presetCrowds || 'The events that fill the bars: the big venues in ' + CITY.name + ', the arenas and stadiums, and the festivals',
+      venuesOff: function () { return venuePool().filter(function (v) { return !crowdVenue(v); }); }, typesOff: cityTypes(['bar', 'movie']), holidays: false },
+    { key: 'parking', label: 'Hard to Park', title: CITY.words.presetParking || 'The big events in ' + CITY.name + ' itself, when parking nearby is hard to find',
+      venuesOff: function () { return venuePool().filter(function (v) { return !parkingVenue(v); }); }, typesOff: cityTypes(['bar', 'movie']) },
     { key: 'all', label: 'Show All', title: 'Every venue, type and team, holidays too', venuesOff: function () { return []; }, typesOff: [], holidays: true }, // the same words as the groups' Show All · Hide All (Steve, 2026-10-12: "Everything and Nothing … is incongruous")
     { key: 'none', label: 'Hide All', title: 'Everything off — build your own view from scratch',
       venuesOff: function () { return state.venues.slice(); }, typesOff: TYPE_LIST.map(function (t) { return t.key; }), teamsOff: true, holidays: false },
@@ -284,6 +288,13 @@
   ];
   var nearVenues = null, nearFix = null, PRESET_NEAR = PRESETS.filter(function (p) { return p.key === 'near'; })[0];
   function cityTypes(keys) { return keys.filter(function (k) { return TYPE_LIST.some(function (t) { return t.key === k; }); }); }
+  var CROWD_SEATS = 5000;
+  function venuePool() { return state.venues.length ? state.venues : Object.keys(CITY.venues).filter(function (v) { return CITY.venues[v].type !== 'bar'; }); }
+  function bigHere(v) { return v !== CITY.groundsVenue && (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }
+  function parkingVenue(v) { return bigHere(v) && venueArea(v) !== 'town'; }
+  function crowdVenue(v) { return bigHere(v) && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v]); }
+  var HOME = PRESETS.filter(function (p) { return p.key === (CITY.defaultPreset || 'default'); })[0] || PRESETS[0];
+  var PRESET_CROWDS = PRESETS.filter(function (p) { return p.key === 'crowds'; })[0];
   var BIG_VENUES = Object.keys(CITY.venues).filter(function (v) { return (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; });
   var BIG_PLACED = BIG_VENUES.filter(function (v) { return CITY.venues[v].geo; });
   var SMALL_COUNT = Object.keys(CITY.venues).length - BIG_VENUES.length;
@@ -348,7 +359,8 @@
     var box = $('fpPresets');
     box.innerHTML = '';
     var hasTown = Object.keys(CITY.venues).some(function (v) { return CITY.venues[v].area === 'town'; }); // a city with nothing a bus ride away has no Neighborhood preset (it would equal Default)
-    var shows = { neighborhood: hasTown, near: BIG_PLACED.length >= 2 && !!navigator.geolocation, local: BIG_VENUES.length >= 1 && SMALL_COUNT >= 3 };
+    var pool = venuePool(), crowdSet = pool.filter(crowdVenue).join('|'), parkSet = pool.filter(parkingVenue).join('|');
+    var shows = { default: HOME.key === 'default', neighborhood: hasTown, near: BIG_PLACED.length >= 2 && !!navigator.geolocation, local: BIG_VENUES.length >= 1 && SMALL_COUNT >= 3, crowds: !!crowdSet, parking: !!parkSet && parkSet !== crowdSet };
     PRESETS.filter(function (p) { return shows[p.key] !== false; }).forEach(function (p) {
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'chip fp-preset'; b.textContent = p.label; b.title = p.title; b.dataset.preset = p.key;
@@ -357,15 +369,16 @@
     });
   }
   function syncPresets() {
-    var nearOn = presetMatches(PRESET_NEAR);
+    var nearOn = presetMatches(PRESET_NEAR), crowdsOn = presetMatches(PRESET_CROWDS);
     document.querySelectorAll('.fp-preset').forEach(function (b) {
       var p = PRESETS.filter(function (x) { return x.key === b.dataset.preset; })[0];
-      var on = !!p && presetMatches(p) && !(nearOn && p.key === 'big');
+      var on = !!p && presetMatches(p) && !((nearOn || crowdsOn) && p.key === 'big');
       b.classList.toggle('is-on', on);
       b.setAttribute('aria-pressed', String(on));
     });
   }
   function applyDefaultFilters() {
+    if (HOME.key !== 'default') { applyPreset(HOME); return; }
     state.badgeMode = { movie: 'ex' };
     state.venueMode = {}; state.teamMode = {}; state.capMode = {};
     DEFAULT_VENUES_OFF.forEach(function (v) { state.venueMode[v] = 'ex'; });
@@ -373,7 +386,7 @@
   // The one test of "the usual view" — the funnel chip, the Default chip
   // and the view note all use it, so they can't disagree (2026-09-20).
   function isDefaultState() {
-    return !state.q && presetMatches(PRESETS[0]);
+    return !state.q && presetMatches(HOME);
   }
   // Matching itself lives in filter.js so other sites filtering this feed
   // (e.g. river's Neighborhood section) can't drift from these rules.
@@ -676,14 +689,14 @@
   // with the usual view ("Also hiding Kraken games and McCaw Hall · Also
   // showing MoPOP"), the search and the sold-out switch named too. A button
   // takes the view back. Nothing shows in the usual view.
-  var PRESET_PHRASE = Object.assign({ near: 'Showing the big venues nearest you.', local: 'Showing the local scene — the bars, clubs, small stages and community calendars.' }, CITY.words.phrases);
+  var PRESET_PHRASE = Object.assign({ crowds: 'Showing the events that bring big crowds.', parking: 'Showing the big events in ' + CITY.name + ', when parking is hard to find.', near: 'Showing the big venues nearest you.', local: 'Showing the local scene — the bars, clubs, small stages and community calendars.' }, CITY.words.phrases);
   function listWords(items) { // "a", "a and b", "a, b and c", "a, b and 3 more"
     if (items.length <= 3) return items.length < 2 ? items.join('') : items.slice(0, -1).join(', ') + ' and ' + items[items.length - 1];
     return items.slice(0, 2).join(', ') + ' and ' + (items.length - 2) + ' more';
   }
   function describeView() {
     var parts = [];
-    var preset = presetMatches(PRESET_NEAR) ? PRESET_NEAR : PRESETS.filter(function (p) { return p.key !== 'default' && presetMatches(p); })[0];
+    var preset = presetMatches(PRESET_NEAR) ? PRESET_NEAR : PRESETS.filter(function (p) { return p.key !== HOME.key && presetMatches(p); })[0];
     if (preset) parts.push(PRESET_PHRASE[preset.key] || 'Showing ' + preset.label + '.');
     else {
       // the checks: what the view is narrowed to
@@ -695,16 +708,16 @@
       if (only.length) parts.push('Only ' + listWords(only) + '.');
       if (kinds.length) parts.push('Just ' + listWords(kinds) + '.');
       // the X's, compared with the usual view
-      var hiding = [], showing = [];
+      var hiding = [], showing = [], homeOff = HOME.venuesOff(), homeTypesOff = HOME.typesOff;
       state.venues.forEach(function (v) {
-        var off = state.venueMode[v] === 'ex', usual = DEFAULT_VENUES_OFF.indexOf(v) < 0;
+        var off = state.venueMode[v] === 'ex', usual = homeOff.indexOf(v) < 0;
         if (off && usual) hiding.push(v); else if (!off && !usual && !only.length) showing.push(v);
       });
       CAP_BANDS.forEach(function (b) { if (state.capMode[b.key] === 'ex') hiding.push(b.label.toLowerCase()); });
       TEAMS.forEach(function (t) { if (state.teamMode[t.slug] === 'ex') hiding.push(t.label + ' games'); });
       TYPE_LIST.forEach(function (t) {
-        var off = state.badgeMode[t.key] === 'ex';
-        if (off && t.key !== 'movie') hiding.push(t.label.toLowerCase()); else if (!off && t.key === 'movie' && !kinds.length && !only.length) showing.push('movies');
+        var off = state.badgeMode[t.key] === 'ex', usual = homeTypesOff.indexOf(t.key) >= 0;
+        if (off && !usual) hiding.push(t.label.toLowerCase()); else if (!off && usual && !kinds.length && !only.length) showing.push(t.key === 'movie' ? 'movies' : t.label.toLowerCase());
       });
       if (hiding.length) parts.push((only.length || kinds.length ? 'Hiding ' : 'Also hiding ') + listWords(hiding) + '.');
       if (showing.length) parts.push('Also showing ' + listWords(showing) + '.');
@@ -720,7 +733,7 @@
     if (!usual) $('viewNoteText').textContent = text;
   }
   $('viewNoteReset').addEventListener('click', function () {
-    applyPreset(PRESETS[0]); state.q = ''; $('searchBox').value = '';
+    applyPreset(HOME); state.q = ''; $('searchBox').value = '';
     applyFilters();
   });
   // ---- the toast: a word after hiding something from the sheet, with Undo ----
@@ -4440,6 +4453,6 @@
   window.LQAHooks = { dayItems: dayItems, byDate: function () { return state.byDate; }, boardEntry: boardEntry, closeDayPop: closeDayPop, syncViewSwitch: syncViewSwitch, fitFilterBar: fitFilterBar, todayStr: todayStr, venueColor: venueColor, onlyVenue: onlyVenue,
     // the Map view's caption offers Reset when the filters leave nothing on the map, and its Cities card ends in the More Cities sheet (Steve, 2026-10-31)
     isDefaultView: function () { return isDefaultState() && !state.soldOnly; },
-    resetFilters: function () { applyPreset(PRESETS[0]); state.q = ''; $('searchBox').value = ''; applyFilters(); },
+    resetFilters: function () { applyPreset(HOME); state.q = ''; $('searchBox').value = ''; applyFilters(); },
     openCities: function () { if (!CITIES || !CITIES.cities || !CITIES.cities.length) return false; if (!citySheet) citySheet = buildCitySheet(); citySheet.open(); return true; } }; // what local-map.js borrows
 })();

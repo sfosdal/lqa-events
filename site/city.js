@@ -478,6 +478,7 @@
 
   global.LQACity = {
     key: 'lqa',
+    defaultPreset: 'crowds',
     name: 'Lower Queen Anne',
     site: 'https://lqa.seattle.here.events/',
     userAgent: 'Mozilla/5.0 (compatible; lqa-events/1.0; +https://lqa.seattle.here.events/)',
