@@ -217,6 +217,13 @@
         var barOnly = {};
         list.forEach(function (e) { barOnly[e.venue] = (barOnly[e.venue] !== false) && e.type === 'bar'; });
         state.venues = Object.keys(vs).filter(function (v) { return !barOnly[v]; }).sort(venueOrder(vs));
+        if (firstView !== null) {
+          var today = todayStr(), soon = {}, untouched = firstView === filterSnap();
+          list.forEach(function (e) { if (e.date >= today) soon[e.venue] = true; });
+          HOME = homeFor(state.venues.filter(function (v) { return soon[v]; }));
+          if (untouched) applyDefaultFilters();
+          firstView = null;
+        }
         var now = new Date();
         state.month = new Date(now.getFullYear(), now.getMonth(), 1);
         // forget saved venues that no longer appear in the feed
@@ -278,55 +285,24 @@
       venuesOff: function () { return state.venues.slice(); }, typesOff: TYPE_LIST.map(function (t) { return t.key; }), teamsOff: true, holidays: false },
     { key: 'neighborhood', label: 'Neighborhood', title: CITY.words.presetNeighborhood,
       venuesOff: function () { return DEFAULT_VENUES_OFF.concat(state.venues.filter(function (v) { return venueArea(v) === 'town' && DEFAULT_VENUES_OFF.indexOf(v) < 0; })); }, typesOff: cityTypes(['movie']) },
-    { key: 'near', label: 'Big Nights Near Me', title: CITY.words.presetNear || 'The big venues closest to you — your browser asks where you are',
-      needs: function () { return !!nearVenues; },
-      venuesOff: function () { return state.venues.filter(function (v) { return !nearVenues || nearVenues.indexOf(v) < 0; }); }, typesOff: cityTypes(['bar']) },
     { key: 'local', label: 'Local Scene', title: CITY.words.presetLocal || 'The bars, clubs, small stages and community calendars — no arenas or stadiums',
       venuesOff: function () { return state.venues.filter(function (v) { return (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }); }, typesOff: cityTypes(['movie']) },
   ];
-  var nearVenues = null, nearFix = null, PRESET_NEAR = PRESETS.filter(function (p) { return p.key === 'near'; })[0];
   function cityTypes(keys) { return keys.filter(function (k) { return TYPE_LIST.some(function (t) { return t.key === k; }); }); }
   var CROWD_SEATS = 5000;
   function venuePool() { return state.venues.length ? state.venues : Object.keys(CITY.venues).filter(function (v) { return CITY.venues[v].type !== 'bar'; }); }
   function bigHere(v) { return v !== CITY.groundsVenue && (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; }
   function parkingVenue(v) { return bigHere(v) && venueArea(v) !== 'town'; }
   function crowdVenue(v) { return bigHere(v) && (CITY.venues[v] || {}).type !== 'expo' && (venueArea(v) !== 'town' || VENUE_CAPACITY[v] >= CROWD_SEATS || !!LQAFilter.VENUE_FESTIVAL[v]); }
-  var HOME = PRESETS.filter(function (p) { return p.key === (CITY.defaultPreset || 'default'); })[0] || PRESETS[0];
+  function presetByKey(k) { return PRESETS.filter(function (p) { return p.key === k; })[0]; }
+  function homeFor(pool) {
+    var h = presetByKey(CITY.defaultPreset || 'crowds') || presetByKey('default');
+    return h.key === 'crowds' && !pool.some(crowdVenue) ? presetByKey('all') : h;
+  }
+  var HOME = homeFor(Object.keys(CITY.venues)), firstView = null;
+  function filterSnap() { return JSON.stringify([state.venueMode, state.badgeMode, state.teamMode, state.capMode, state.holidays, state.soldOnly]); }
   var BIG_VENUES = Object.keys(CITY.venues).filter(function (v) { return (VENUE_CAPACITY[v] || 0) >= BIG_NIGHT_SEATS; });
-  var BIG_PLACED = BIG_VENUES.filter(function (v) { return CITY.venues[v].geo; });
   var SMALL_COUNT = Object.keys(CITY.venues).length - BIG_VENUES.length;
-  function kmBetween(a, b) {
-    var r = Math.PI / 180, dl = (b[0] - a[0]) * r, dg = (b[1] - a[1]) * r;
-    var h = Math.pow(Math.sin(dl / 2), 2) + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.pow(Math.sin(dg / 2), 2);
-    return 12742 * Math.asin(Math.sqrt(h));
-  }
-  function nearestBig(lat, lon) {
-    var d = BIG_PLACED.map(function (v) { return [kmBetween([lat, lon], CITY.venues[v].geo), v]; }).sort(function (a, b) { return a[0] - b[0]; });
-    if (!d.length || d[0][0] > 25) return null;
-    var close = d.filter(function (x) { return x[0] <= 5; });
-    if (close.length < 3) close = d.slice(0, 3).filter(function (x) { return x[0] <= 25; });
-    return close.map(function (x) { return x[1]; });
-  }
-  function useNear(b, p) {
-    function go(fix) {
-      b.classList.remove('is-busy'); b.removeAttribute('aria-busy');
-      var list = nearestBig(fix[0], fix[1]);
-      if (!list) { showToast('You are not near ' + CITY.name + ' — nothing changed'); return; }
-      nearVenues = list; applyPreset(p); applyFilters();
-      showToast('Big venues nearest you: ' + listWords(list));
-    }
-    if (nearFix && Date.now() - nearFix[2] < 600000) { go(nearFix); return; }
-    var carried = !nearFix && /^(-?[\d.]+),(-?[\d.]+)/.exec(new URLSearchParams(location.search).get('me') || '');
-    if (carried) { nearFix = [+carried[1], +carried[2], Date.now()]; go(nearFix); return; }
-    if (!navigator.geolocation) { showToast('This browser gives no location'); return; }
-    b.classList.add('is-busy'); b.setAttribute('aria-busy', 'true');
-    navigator.geolocation.getCurrentPosition(function (pos) {
-      nearFix = [pos.coords.latitude, pos.coords.longitude, Date.now()]; go(nearFix);
-    }, function (err) {
-      b.classList.remove('is-busy'); b.removeAttribute('aria-busy');
-      showToast(err && err.code === 1 ? 'Location permission was declined' : 'Your location could not be found');
-    }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 });
-  }
   function applyPreset(p) { // a preset is X's only — nothing checked
     state.venueMode = {}; state.badgeMode = {}; state.teamMode = {}; state.capMode = {};
     p.venuesOff().forEach(function (v) { state.venueMode[v] = 'ex'; });
@@ -339,7 +315,6 @@
   // each group against the preset's lists (only keys the panel shows count,
   // so a saved exclusion for a venue that left the feed can't spoil a match).
   function presetMatches(p) {
-    if (p.needs && !p.needs()) return false;
     if (anyIncluded() || modeKeys(state.capMode, 'ex').length) return false; // presets X things; a check or a band anywhere is a view of its own
     var off = function (g) {
       var gi = groupInfo(g);
@@ -357,11 +332,11 @@
     box.innerHTML = '';
     var hasTown = Object.keys(CITY.venues).some(function (v) { return CITY.venues[v].area === 'town'; }); // a city with nothing a bus ride away has no Neighborhood preset (it would equal Default)
     var pool = venuePool(), crowdSet = pool.filter(crowdVenue).join('|'), parkSet = pool.filter(parkingVenue).join('|');
-    var shows = { default: HOME.key === 'default', neighborhood: hasTown, near: BIG_PLACED.length >= 2 && !!navigator.geolocation, local: BIG_VENUES.length >= 1 && SMALL_COUNT >= 3, crowds: !!crowdSet, parking: !!parkSet && parkSet !== crowdSet };
+    var shows = { default: HOME.key === 'default', neighborhood: hasTown, local: BIG_VENUES.length >= 1 && SMALL_COUNT >= 3, crowds: !!crowdSet, parking: !!parkSet && parkSet !== crowdSet };
     PRESETS.filter(function (p) { return shows[p.key] !== false; }).forEach(function (p) {
       var b = document.createElement('button');
       b.type = 'button'; b.className = 'chip fp-preset'; b.textContent = p.label; b.title = p.title; b.dataset.preset = p.key;
-      b.addEventListener('click', function () { if (p.key === 'near') useNear(b, p); else { applyPreset(p); applyFilters(); } });
+      b.addEventListener('click', function () { applyPreset(p); applyFilters(); });
       box.appendChild(b);
     });
   }
@@ -374,7 +349,7 @@
     });
   }
   function applyDefaultFilters() {
-    if (HOME.key !== 'default') { applyPreset(HOME); return; }
+    if (HOME.key !== 'default') { var so = state.soldOnly, hol = state.holidays; applyPreset(HOME); state.soldOnly = so; state.holidays = state.holidays || hol; return; }
     state.badgeMode = { movie: 'ex' };
     state.venueMode = {}; state.teamMode = {}; state.capMode = {};
     DEFAULT_VENUES_OFF.forEach(function (v) { state.venueMode[v] = 'ex'; });
@@ -632,7 +607,7 @@
   function loadFilters() {
     var raw = null;
     try { raw = localStorage.getItem('lqa-filters'); } catch (e) { /* unreadable storage */ }
-    if (raw == null) { applyDefaultFilters(); return; } // first visit
+    if (raw == null) { applyDefaultFilters(); firstView = filterSnap(); return; } // first visit
     try {
       var s = JSON.parse(raw);
       if (s.v === 4 || s.v === 3 || s.v === 2) {
@@ -685,14 +660,14 @@
   // with the usual view ("Also hiding Kraken games and McCaw Hall · Also
   // showing MoPOP"), the search and the sold-out switch named too. A button
   // takes the view back. Nothing shows in the usual view.
-  var PRESET_PHRASE = Object.assign({ crowds: 'Showing the events that bring big crowds.', parking: 'Showing the big events in ' + CITY.name + ', when parking is hard to find.', near: 'Showing the big venues nearest you.', local: 'Showing the local scene — the bars, clubs, small stages and community calendars.' }, CITY.words.phrases);
+  var PRESET_PHRASE = Object.assign({ crowds: 'Showing the events that bring big crowds.', parking: 'Showing the big events in ' + CITY.name + ', when parking is hard to find.', local: 'Showing the local scene — the bars, clubs, small stages and community calendars.' }, CITY.words.phrases);
   function listWords(items) { // "a", "a and b", "a, b and c", "a, b and 3 more"
     if (items.length <= 3) return items.length < 2 ? items.join('') : items.slice(0, -1).join(', ') + ' and ' + items[items.length - 1];
     return items.slice(0, 2).join(', ') + ' and ' + (items.length - 2) + ' more';
   }
   function describeView() {
     var parts = [];
-    var preset = presetMatches(PRESET_NEAR) ? PRESET_NEAR : PRESETS.filter(function (p) { return p.key !== HOME.key && presetMatches(p); })[0];
+    var preset = PRESETS.filter(function (p) { return p.key !== HOME.key && presetMatches(p); })[0];
     if (preset) parts.push(PRESET_PHRASE[preset.key] || 'Showing ' + preset.label + '.');
     else {
       // the checks: what the view is narrowed to
