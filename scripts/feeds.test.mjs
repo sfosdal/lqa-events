@@ -146,6 +146,15 @@ test('schema.org events: the wall-clock start, the room, sold out when every off
   assert.equal(parseJsonLdEvents(html, { venue: 'Plaza de Toros Cancún' })[2].venue, 'Plaza de Toros Cancún'); // a per-venue feed pins the row
 });
 
+test('schema.org events, `weekly`: one Event spanning several weeks is one row per week from its start through its end', () => {
+  const santa = { '@type': 'Festival', name: 'Seattle SantaCon 2026', url: 'https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1', startDate: '2026-12-05T12:00:00-08:00', endDate: '2026-12-20T02:00:00-08:00', location: { '@type': 'Place', name: "Merchant's Cafe and Saloon" } };
+  const html = `<script type="application/ld+json">${JSON.stringify(santa)}</script>`;
+  assert.deepEqual(parseJsonLdEvents(html, { weekly: true }).map((e) => [e.date, e.time]), [['2026-12-05', '12:00'], ['2026-12-12', '12:00'], ['2026-12-19', '12:00']]);
+  assert.deepEqual(parseJsonLdEvents(html).map((e) => e.date), ['2026-12-05']); // without it, the start only
+  const one = `<script type="application/ld+json">${JSON.stringify({ ...santa, endDate: '2026-12-06T02:00:00-08:00' })}</script>`;
+  assert.deepEqual(parseJsonLdEvents(one, { weekly: true }).map((e) => e.date), ['2026-12-05']); // a one-night event stays one row
+});
+
 test('the empty-list gate stops a build whose own pull has nothing upcoming, unless allowed', () => {
   const today = '2026-10-13';
   assert.equal(emptyListGate([{ date: '2026-10-20' }], today, 6, {}), true);

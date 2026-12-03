@@ -379,6 +379,18 @@
       url: 'https://www.seattlepridefest.org/schedule',
       icon: 'marks/venues/seattlepridefest.org.png',
     },
+    'Seattle SantaCon': {
+      geo: [47.6017, -122.3343],
+      capacity: 2000,
+      area: 'town',
+      festival: true,
+      type: 'community',
+      cssVar: '--v-santacon',
+      color: '#ff9aa8',
+      url: 'https://seattlesantacon.org/',
+      feed: { kind: 'linked', url: 'https://seattlesantacon.org/', match: /eventbrite\.com\/e\/seattle-santacon/, max: 2, weekly: true },
+      icon: 'marks/venues/seattlesantacon.org.png',
+    },
     'Capitol Hill Block Party': {
       geo: [47.6142, -122.3185], // placed by hand
       capacity: 30000,
@@ -399,7 +411,7 @@
   // part of the grounds' calendar until the Rep's own feed took them over
   // (2026-09-15). The campus festivals show by default; the Block Party
   // and the music rooms around town start off like the other bus rides.
-  var DEFAULT_ON = ['Climate Pledge Arena', 'Seattle Center', 'McCaw Hall', 'Lumen Field', 'T-Mobile Park', 'Seattle Rep'];
+  var DEFAULT_ON = ['Climate Pledge Arena', 'Seattle Center', 'McCaw Hall', 'Lumen Field', 'T-Mobile Park', 'Seattle Rep', 'Seattle SantaCon'];
   var DEFAULT_OFF = ['MoPOP', "Children's Theatre", 'Cornish Playhouse', 'SIFF Cinema Uptown', 'Pacific Science Center',
     'The Vera Project', 'On the Boards', 'KEXP', 'Convention Center', 'Starfire Stadium', 'Husky Stadium',
     'Capitol Hill Block Party', 'Paramount Theatre', 'Showbox at the Market', 'Showbox SoDo', 'The Crocodile'];
@@ -452,6 +464,7 @@
     ['venue', 'Capitol Hill Block Party'], // 2026-10-05, the Block Party (named 'Capitol Hill' for a few hours, never deployed)
     ['venue', 'Bumbershoot'], ['venue', 'Northwest Folklife'], ['venue', 'PrideFest'], // 2026-10-05, the Festivals group
     ['venue', 'Paramount Theatre'], ['venue', 'Showbox at the Market'], ['venue', 'Showbox SoDo'], ['venue', 'The Crocodile'], // 2026-10-05, Around Town's music rooms
+    ['venue', 'Seattle SantaCon'],
   ];
 
   // The words the page uses for the place

@@ -32,7 +32,7 @@
   --v-goat: #2f8f7c;     /* local bars: a muted sea-green (The Traveling Goat) */
   --v-rep: #c0392b;      /* Seattle Rep: a stage-curtain red, the one warm hue */
   --v-chbp: #7a8c2e;     /* the festivals (2026-10-05): the Block Party an olive green-gold, */
-  --v-bumber: #c47a2b; --v-folklife: #5a8f3c; --v-pride: #c04a8a; /* Bumbershoot amber, Folklife leaf green, PrideFest pink */
+  --v-bumber: #c47a2b; --v-folklife: #5a8f3c; --v-pride: #c04a8a; --v-santacon: #c8102e; /* Bumbershoot amber, Folklife leaf green, PrideFest pink */
   --v-paramount: #a0522d; --v-showbox: #b8860b; --v-sodo: #5b6b8a; --v-croc: #3b9142; /* Around Town's music rooms (2026-10-05): the Paramount's brick sienna, the Market's neon gold, SoDo slate, crocodile green */
   --venue-text: 72%;     /* how much of the venue hue the card's venue label keeps (light mode) */
   --tint: 26%;           /* the venue wash behind a series card (light mode; 13% in the dark palette) */
