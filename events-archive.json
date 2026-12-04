@@ -12505,6 +12505,191 @@
     "checked": "2026-12-01T11:50:52.117Z",
     "from": 37.35
    }
+  },
+  {
+   "venue": "Convention Center",
+   "title": "INTERFACE 2026",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://f2fevents.com/event/sea25/",
+   "type": "expo",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "The Chamber's 2026 Public Officials Reception",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.seattlechamber.com/",
+   "type": "community",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Corporate Member Weekend",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/corporate-member-weekend/"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Igniter Evening: Flutter & Flourish",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/igniter-evening-flutter-flourish/"
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "Hockey Happy Hour",
+   "date": "2026-12-03",
+   "time": ""
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47945",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-03",
+   "time": "12:30:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-field-trips-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Student Matinee)",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "url": "https://www.stgpresents.org/events/the-outsiders-student-matinee/",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-03",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-03",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:54:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-03",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43765"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-03",
+   "time": "16:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:38:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Dallas Stars",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-dallas-stars-seattle-washington-12-03-2026/event/0F0064C4A082A2C8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+",
+     "HULU",
+     "Disney+",
+     "SN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-29T20:41:07.518Z",
+    "from": 49.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "David Dondero, Barton Carroll, Lenny Voter",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/G451add1f25f",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Beavis and Butt-Head Do America",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-open-road/beavis-and-butt-head-do-america",
+   "end": "20:21:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-03-2026/event/0F0064FDB1979980",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:57:41.385Z",
+    "from": 67.6
+   }
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "The Traveling Goat Presents: G-Ray",
+   "date": "2026-12-03",
+   "time": "19:30:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-03",
+   "time": "19:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:46:00"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Kamasi Washington with Bartees Strange, mega cat",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1593448/kamasi-washington-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   }
  ]
 }
