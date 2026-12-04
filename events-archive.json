@@ -12676,6 +12676,15 @@
    "time": "19:30:00"
   },
   {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
    "venue": "SIFF Cinema Uptown",
    "title": "Club Kid",
    "date": "2026-12-03",
