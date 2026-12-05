@@ -12809,13 +12809,7 @@
    "date": "2026-12-04",
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-04-2026/event/0F0064FDB19E9987",
-   "type": "arts",
-   "tickets": {
-    "box": null,
-    "resale": 0,
-    "checked": "2026-11-21T00:58:01.404Z",
-    "from": 67.6
-   }
+   "type": "arts"
   },
   {
    "venue": "Showbox SoDo",
