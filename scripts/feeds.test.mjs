@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites } from './feeds.mjs';
+import { mapTribeEvents, tribeType, feedSources, emptyListGate, spanishDates, parseTusboletosList, tusboletosTimes, decodeBody, parseJsonLdEvents, parseIcs, icsToTribeRows, ticketeraDates, parseTicketeraList, parseTicketeraDetail, pageRoom, icsStart, mapIcsFile, eventLinks, mapSquarespaceEvents, cardDates, parseCards, mapNpsEvents, cardClock, mapLocalistEvents, parseLudus, parseBoldtypeList, mapSpektrix, parseMecInit, parseMecCards, parseRssEvents, mapDicePage, popmenuSections, mapPopmenuEvents, feedFailedVenues, feedQuietVenues, feedQuietSites, PAUSED_KINDS } from './feeds.mjs';
 
 const room = 'Field Arts &#038; Events Hall &#8211; Donna M. Morris Theater';
 const row = (title, start, extra = {}) => ({ title, start_date: start, status: 'publish', all_day: false, venue: { venue: room }, categories: [], ...extra });
@@ -583,4 +583,20 @@ test('mapPopmenuEvents: `rename` takes a promoter\'s "X Presents" off the title,
   ];
   const { events } = mapPopmenuEvents(list, { ...MUSE_OPTS, rename: [[/^[^:]*?\bpresents?\s+/i, '']], drop: /^private event$/i });
   assert.deepEqual(events.map((e) => e.title), ['Global Ringo with Pepper Davis', 'Noreh', 'Caleb Lee Hutchinson: Long Line of Losers Tour']);
+});
+
+test('feedSources: a paused kind (DICE) makes no call and leaves its venue quiet, so its last rows are kept', async () => {
+  assert.ok(PAUSED_KINDS.has('dice'));
+  const realFetch = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => { calls++; throw new Error('no call expected'); };
+  feedQuietVenues.clear(); feedQuietSites.clear(); feedFailedVenues.clear();
+  try {
+    const city = { types: [{ key: 'concert' }], venues: { 'Soda Bar': { type: 'concert', feed: { kind: 'dice', url: 'https://dice.fm/venue/soda-bar-x' } } }, feeds: [{ kind: 'dice', url: 'https://dice.fm/venue/club-y', label: 'Club Y' }] };
+    for (const t of feedSources(city, 'ua')) assert.deepEqual(await t(), []);
+    assert.equal(calls, 0);
+    assert.deepEqual(feedQuietVenues.get('Soda Bar'), ['https://dice.fm/venue/soda-bar-x']);
+    assert.equal(feedQuietSites.get('https://dice.fm/venue/club-y'), 'Club Y');
+    assert.equal(feedFailedVenues.size, 0);
+  } finally { globalThis.fetch = realFetch; feedQuietVenues.clear(); feedQuietSites.clear(); }
 });

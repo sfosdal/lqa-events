@@ -1388,6 +1388,11 @@ async function fetchPopmenu(url, ua, label, opts) {
   return events;
 }
 
+// Kinds whose reading is paused: no call is made, and the venue counts as a calendar that listed nothing, so
+// keepQuietVenues keeps the rows it gave until their dates pass. DICE: its Terms of Use (US, 8.4) bar scripts and
+// crawlers, so it waits for DICE's written yes (Steve, 2026-12-04: "drop dice (for now)").
+export const PAUSED_KINDS = new Set(['dice']);
+
 const KINDS = { tribe: fetchTribe, ics: fetchIcs, tusboletos: fetchTusboletos, jsonld: fetchJsonLd, ticketera: fetchTicketera, icsfile: fetchIcsFile, linked: fetchLinked, squarespace: fetchSquarespace, cards: fetchCards, nps: fetchNps, localist: fetchLocalist, ludus: fetchLudus, boldtype: fetchBoldtype, spektrix: fetchSpektrix, mec: fetchMec, rss: fetchRss, aeg: fetchAeg, plot: fetchPlot, dice: fetchDice, popmenu: fetchPopmenu };
 
 /**
@@ -1419,7 +1424,8 @@ export function feedSources(city, ua) {
     // answered and listed nothing goes to feedQuietVenues, and a city-wide feed that failed or listed nothing to
     // feedQuietSites: merge.mjs keepQuietVenues keeps the rows they gave.
     let rows;
-    try { rows = await fn(feed.url, ua, label, { drop: feed.drop, maxRepeat: feed.maxRepeat, venues: feed.venues, rooms: feed.rooms || feed.venues, types, defaultType: venue ? city.venues[venue].type : feed.type, feed, venue, tz: city.tz }); }
+    if (PAUSED_KINDS.has(feed.kind)) { console.log(`${label}: ${feed.kind} reading paused, its last rows are kept`); rows = []; }
+    else try { rows = await fn(feed.url, ua, label, { drop: feed.drop, maxRepeat: feed.maxRepeat, venues: feed.venues, rooms: feed.rooms || feed.venues, types, defaultType: venue ? city.venues[venue].type : feed.type, feed, venue, tz: city.tz }); }
     catch (err) { if (venue) feedFailedVenues.add(venue); else feedQuietSites.set(feed.url, label); throw err; }
     if (!rows.length) { if (!venue) feedQuietSites.set(feed.url, label); else if (feedFailedHost(feed.url)) feedFailedVenues.add(venue); else feedQuietVenues.set(venue, (feedQuietVenues.get(venue) || []).concat(feed.url)); }
     return rows;
