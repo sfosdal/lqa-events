@@ -8,11 +8,12 @@
 //
 //   node scripts/capacity-seed.mjs          # events from the live feed
 //   FEED=site/events.json node scripts/capacity-seed.mjs   # a local build's
+//   CAPACITY_OUT=…/capacity.json FEED=https://lqa.seattle.here.events/events.json node scripts/capacity-seed.mjs   # tools/soldout/run.sh
 import { readFileSync, writeFileSync } from 'node:fs';
 import { stampCapacity, tmEventId } from './capacity.mjs';
 import { CITY } from './badges.mjs';
 
-const OUT = new URL('./data/capacity.json', import.meta.url);
+const OUT = process.env.CAPACITY_OUT || new URL('./data/capacity.json', import.meta.url); // here-core's tools/soldout/run.sh: the file on the `soldout` branch
 const FEED = process.env.FEED || 'https://lqa.seattle.here.events/events.json';
 const today = new Date().toISOString().slice(0, 10);
 let file = { events: {} };
