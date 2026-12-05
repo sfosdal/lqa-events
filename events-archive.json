@@ -12699,6 +12699,145 @@
    "date": "2026-12-03",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1593448/kamasi-washington-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47946",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-04",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-04",
+   "time": "15:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:02:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-04",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43766"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-04",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:13:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Symetra Holiday Film Series at Winterfest: Prancer",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/symetra-holiday-film-series-at-winterfest-prancer",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Apes of the State - 10 Year Anniversary ",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/V58759e2b1b1",
+   "type": "concert",
+   "end": "23:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-04",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "21:09:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:31:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: Opening Night",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-opening-night"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47375",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-04-2026/event/0F0064FDB19E9987",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:58:01.404Z",
+    "from": 67.6
+   }
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Frost Children with Kuru",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1587773/frost-children-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Bolo The DJ with Leah York and Desejo B2B Kusco",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1569821/bolo-the-dj-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Club 90's: 2000's Night",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://calendar.thecrocodile.com/shows/club-90-s-2000-s-night-04-dec",
+   "type": "concert"
   }
  ]
 }
