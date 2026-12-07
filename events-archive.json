@@ -12973,7 +12973,8 @@
    "date": "2026-12-05",
    "time": "14:00:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
-   "type": "arts"
+   "type": "arts",
+   "soldOut": true
   },
   {
    "venue": "Children's Theatre",
@@ -13125,7 +13126,8 @@
    "date": "2026-12-05",
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
-   "type": "arts"
+   "type": "arts",
+   "soldOut": true
   },
   {
    "venue": "Seattle Center",
@@ -13163,6 +13165,272 @@
    "date": "2026-12-05",
    "time": "21:30",
    "url": "https://calendar.thecrocodile.com/shows/bingo-loco-presents-name-that-song-05-dec-98015",
+   "type": "concert"
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "Hockey Happy Hour",
+   "date": "2026-12-06",
+   "time": ""
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43768"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47948",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Urban Craft Uprising",
+   "date": "2026-12-06",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/urban-craft-uprising-x47108",
+   "type": "expo"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51753"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-06",
+   "time": "11:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "14:12:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "14:31:00"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47378",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Garfield Jazz Band",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-garfield-jazz-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-06-2026/event/0F0064FDB1B599AB",
+   "type": "arts",
+   "capacity": 3015,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:09:31.997Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "14:54:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51754"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Kraken Pregame in the Armory 26/27",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27-x51925",
+   "free": true,
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN+",
+     "Prime Video",
+     "KONG"
+    ]
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-06",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Twilight",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/programs-and-events/siff-book-club/twilight",
+   "end": "18:07:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Buffalo Sabres",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-buffalo-sabres-seattle-washington-12-06-2026/event/0F0064C4A088A2D0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN+",
+     "Prime Video",
+     "KONG"
+    ]
+   },
+   "capacity": 16061,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-05T21:29:58.541Z",
+    "from": 60.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47379",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-06-2026/event/0F0064FDB1BB99B3",
+   "type": "arts",
+   "capacity": 3015,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:09:52.180Z",
+    "from": 55.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-06",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:13:00"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "2026 ONEUS World Tour: Full Moon",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Mask-Required",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "New Works Reading: Antigone",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/antigone",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51897"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "How The Grouch Stole Christmas Tour 2026 - The Grouch & Eligh ft. AmpLive, Brother Ali & Lyrics Born",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/how-the-grouch-stole-christmas-tour-2026-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali-06-dec",
    "type": "concert"
   }
  ]
