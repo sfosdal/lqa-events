@@ -13432,6 +13432,129 @@
    "time": "20:00",
    "url": "https://calendar.thecrocodile.com/shows/how-the-grouch-stole-christmas-tour-2026-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali-06-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47949",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-07",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-07",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-07",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43769"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-07",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:16:00"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Dallas Cowboys",
+   "date": "2026-12-07",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-dallas-cowboys-seattle-washington-12-07-2026/event/0F006482E68C74B1",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   "capacity": 66335,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-06T20:26:04.449Z",
+    "from": 154.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Damnation",
+   "date": "2026-12-07",
+   "time": "18:30:00",
+   "url": "https://www.siff.net/programs-and-events/siff-movie-club/damnation",
+   "end": "20:26:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Olivia Rodrigo: The Unraveled Tour",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-seattle-washington-12-07-2026/event/0F00649DD1062FF0",
+   "type": "concert",
+   "capacity": 15949,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T01:05:53.205Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Reward, Foxglove, thedaybeforewemet, Withered",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/h4fc68b0ad01",
+   "type": "concert",
+   "end": "23:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "The Traveling Goat",
+   "type": "bar",
+   "url": "https://www.travelinggoatseattle.com/events",
+   "title": "Guess What? Trivia!",
+   "date": "2026-12-07",
+   "time": "19:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:28:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Emo Orchestra w/ Spill Canvas",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/emo-orchestra-w-spill-canvas-07-dec",
+   "type": "concert"
   }
  ]
 }
