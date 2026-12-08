@@ -29,7 +29,6 @@
   --v-mccaw: #a32a7a;
   --v-scc: #4f7ca3;       /* Convention Center: steel blue, a step off the arena's */
   --v-sct: #2c8c9e; --v-mopop: #b34a9a; --v-pacsci: #2a7fb8; --v-kexp: #6d4fc4; /* the campus neighbours */
-  --v-goat: #2f8f7c;     /* local bars: a muted sea-green (The Traveling Goat) */
   --v-rep: #c0392b;      /* Seattle Rep: a stage-curtain red, the one warm hue */
   --v-chbp: #7a8c2e;     /* the festivals (2026-10-05): the Block Party an olive green-gold, */
   --v-bumber: #c47a2b; --v-folklife: #5a8f3c; --v-pride: #c04a8a; --v-santacon: #c8102e; /* Bumbershoot amber, Folklife leaf green, PrideFest pink */
@@ -73,7 +72,7 @@
     --line: #333f4a; --gold: #f08a33; --gold-soft: #3a2a1a;
     --v-cornish: #3ecf97; --v-cpa: #4da3f0; --v-tmobile: #8ad8e0; --v-seactr: #6a72e6;
     --v-lumen: #8b8fe8; --v-husky: #c4a0f0; --v-siff: #b596e0; --v-vera: #a26be6; --v-otb: #e07ae0; --v-mccaw: #d158a7;
-    --v-scc: #7fa7cc; --v-sct: #6cc9db; --v-mopop: #e88ad8; --v-pacsci: #62b8f7; --v-kexp: #b48cf5; --v-goat: #5fb3a1; --v-rep: #f0827a;
+    --v-scc: #7fa7cc; --v-sct: #6cc9db; --v-mopop: #e88ad8; --v-pacsci: #62b8f7; --v-kexp: #b48cf5; --v-rep: #f0827a;
     --v-paramount: #e39a6e; --v-showbox: #e8c45a; --v-sodo: #aab8d6; --v-croc: #7ed67f;
     --venue-text: 100%; --tint: 13%;
     --row-a: #1e252c; --row-b: #2c343c;
@@ -92,7 +91,7 @@
   --line: #333f4a; --gold: #f08a33; --gold-soft: #3a2a1a;
   --v-cornish: #3ecf97; --v-cpa: #4da3f0; --v-tmobile: #8ad8e0; --v-seactr: #6a72e6;
   --v-lumen: #8b8fe8; --v-husky: #c4a0f0; --v-siff: #b596e0; --v-vera: #a26be6; --v-otb: #e07ae0; --v-mccaw: #d158a7;
-  --v-scc: #7fa7cc; --v-sct: #6cc9db; --v-mopop: #e88ad8; --v-pacsci: #62b8f7; --v-kexp: #b48cf5; --v-goat: #5fb3a1; --v-rep: #f0827a;
+  --v-scc: #7fa7cc; --v-sct: #6cc9db; --v-mopop: #e88ad8; --v-pacsci: #62b8f7; --v-kexp: #b48cf5; --v-rep: #f0827a;
   --v-paramount: #e39a6e; --v-showbox: #e8c45a; --v-sodo: #aab8d6; --v-croc: #7ed67f;
   --venue-text: 100%; --tint: 13%;
   --row-a: #1e252c; --row-b: #2c343c;

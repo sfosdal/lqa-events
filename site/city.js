@@ -238,13 +238,6 @@
       color: '#b48cf5',
       url: 'https://www.kexp.org/events/kexp-events/',
     },
-    'The Traveling Goat': {
-      geo: [47.62524, -122.35692],
-      cssVar: '--v-goat',
-      color: '#5fb3a1',
-      url: 'https://www.travelinggoatseattle.com/events',
-      icon: 'marks/traveling-goat.png',
-    },
     'T-Mobile Park': {
       geo: [47.5914, -122.33251],
       capacity: 47900,
@@ -432,7 +425,6 @@
     { key: 'arts', label: 'Arts & Theater', title: 'Opera, ballet, plays, comedy, dance' },
     { key: 'movie', label: 'Movies', title: 'Film screenings at SIFF Cinema Uptown — unchecked by default' },
     { key: 'expo', label: 'Conventions', title: 'Conventions, conferences, trade and consumer shows — the Convention Center, Exhibition Hall, Fisher Pavilion' },
-    { key: 'bar', label: 'Neighborhood', title: 'Trivia, live music, watch parties and specials at neighborhood bars — The Traveling Goat so far' },
   ];
   var MOVIE_VENUE = 'SIFF Cinema Uptown'; // the cinema: a view of only its movies is the "movies" view, not a venue view
 

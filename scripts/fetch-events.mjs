@@ -13,7 +13,7 @@
  */
 import './failures.mjs'; // first: every outside call retried, the ones still failing written to failures.json (Steve, 2026-10-29)
 import { readFileSync } from 'node:fs';
-import { parseScListing, scListingDates, parseScVenueCats, mapDiceEvents, parseSiffScreenings, mapOtbEvents, mapRepEvents, scType, mapSccEvents, mccawUrlMap, parseSctCalendar, parseMopopCalendar, parsePacsciEvents, parseKexpEvents, parseGoatEvents, parseBlockPartyArtists, parseBumbershootSchedule, mapPrideFestEvents, parseFolklifeDates, parseShowboxEvents, parseMarinersIndex, parseMarinersEvent } from './sources.mjs';
+import { parseScListing, scListingDates, parseScVenueCats, mapDiceEvents, parseSiffScreenings, mapOtbEvents, mapRepEvents, scType, mapSccEvents, mccawUrlMap, parseSctCalendar, parseMopopCalendar, parsePacsciEvents, parseKexpEvents, parseBlockPartyArtists, parseBumbershootSchedule, mapPrideFestEvents, parseFolklifeDates, parseShowboxEvents, parseMarinersIndex, parseMarinersEvent } from './sources.mjs';
 import { feedFailedVenues, chromeFetch } from './feeds.mjs';
 import { applySetTimes } from './settimes.mjs';
 import { CITY } from './badges.mjs';
@@ -271,17 +271,6 @@ async function kexp() {
   return out;
 }
 
-// Neighborhood bars: their nights are typed 'bar' (the site's "Local Bars"
-// filter) and the venue stays out of the site's venue list — one type
-// switch covers every bar. The Traveling Goat is the first; each carries
-// its events page as the link, since the listings have none of their own.
-const GOAT_URL = 'https://www.travelinggoatseattle.com/events';
-async function travelingGoat() {
-  const evs = parseGoatEvents(await pageText(GOAT_URL)).map((e) => ({ venue: 'The Traveling Goat', type: 'bar', url: GOAT_URL, ...e }));
-  console.log(`Traveling Goat: ${evs.length} events`);
-  return evs;
-}
-
 // ---- Festivals (the panel's Festivals group, 2026-10-05) -----------------
 // A festival is its own venue, named for itself, with one event per
 // festival day; the day's headliners are the title, the whole bill `lineup`
@@ -383,6 +372,7 @@ await build({
   feedUrlOld: 'https://lqa.here.events/events.json',
   archiveUrl: 'https://raw.githubusercontent.com/sfosdal/lqa-events/archive/events-archive.json',
   church: false,
+  keepRow: (e) => e.venue !== 'The Traveling Goat' && !/travelinggoatseattle\.com/i.test(e.url || ''),
   // Dedicated per-venue sources run first (better times and ticket links): the Ticketmaster venues (city.js `tm`), in
   // the city's order, the venues' own calendars (city.js `feed`), then the readers above. Every venue is read from
   // Ticketmaster AND its own events site (Steve, 2026-10-26); one of the two leads and the other is SECONDARY (city.js
@@ -403,7 +393,6 @@ await build({
     mopop,
     pacificScienceCenter,
     kexp,
-    travelingGoat,
     capitolHillBlockParty, bumbershoot, prideFest, folklife,
   ],
   // ...then the campus-wide sweep fills in every other venue (McCaw Hall included), reading the rows above under

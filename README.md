@@ -109,10 +109,7 @@ The same codes carry the view into the two things that leave the page (2026-10-2
   campus neighbours Seattle Center's calendar doesn't carry: Seattle
   Children's Theatre (month grids on sct.org; classes skipped), MoPOP (the
   calendar list on mopop.org/events), Pacific Science Center (its events
-  page) and KEXP (its own list, station events only), plus the first
-  neighborhood bar, The Traveling Goat (its Wix events page; typed `bar`,
-  which the site shows as "Local Bars" — bars get the one type switch and
-  stay out of the venue list), and the festivals — each its own venue,
+  page) and KEXP (its own list, station events only), plus the festivals — each its own venue,
   named for itself, one event per festival day titled with the day's
   headliners, the whole bill in the calendar feed's description, together
   in the panel's Festivals group (`LQAFilter.VENUE_FESTIVAL`; Bumbershoot,
