@@ -1937,14 +1937,6 @@
    "end": "23:00:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-09-07",
-   "time": "19:00:00"
-  },
-  {
    "venue": "KEXP",
    "title": "Haute & Freddy Live on KEXP (Open To The Public)",
    "date": "2026-09-08",
@@ -2188,14 +2180,6 @@
    "url": "https://www.siff.net/cinema/in-theaters/tony",
    "movie": true,
    "end": "21:16:00"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Piffle",
-   "date": "2026-09-10",
-   "time": "19:30:00"
   },
   {
    "venue": "Seattle Center",
@@ -2525,14 +2509,6 @@
    "end": "20:03:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-09-14",
-   "time": "19:00:00"
-  },
-  {
    "venue": "SIFF Cinema Uptown",
    "title": "Teenage Sex and Death at Camp Miasma",
    "date": "2026-09-14",
@@ -2798,27 +2774,11 @@
    "end": "20:13:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Storm Happy Hour",
-   "date": "2026-09-17",
-   "time": "19:00:00"
-  },
-  {
    "venue": "On the Boards",
    "title": "Clayton Lee",
    "date": "2026-09-17",
    "time": "19:30:00",
    "url": "https://ontheboards.org/events/26-27/goldberg-variations"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Cass & Tay",
-   "date": "2026-09-17",
-   "time": "19:30:00"
   },
   {
    "venue": "Convention Center",
@@ -3059,14 +3019,6 @@
    "url": "https://www.mopop.org/events/the-brunch-bundle-at-mopop-6"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "It’s Negroni Week! Sept 21-27",
-   "date": "2026-09-20",
-   "time": ""
-  },
-  {
    "venue": "Seattle Center",
    "title": "Sea Mar Fiestas Patrias 2026",
    "date": "2026-09-20",
@@ -3161,14 +3113,6 @@
    "url": "https://www.siff.net/cinema/in-theaters/late-fame",
    "movie": true,
    "end": "20:36:00"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-09-21",
-   "time": "19:00:00"
   },
   {
    "venue": "Climate Pledge Arena",
@@ -3451,14 +3395,6 @@
    "url": "https://www.seattlerep.org/events/special-events/eulogy",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Earl Brooks",
-   "date": "2026-09-24",
-   "time": "19:30:00"
   },
   {
    "venue": "Seattle Rep",
@@ -3956,14 +3892,6 @@
    "end": "21:10:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-09-28",
-   "time": "19:00:00"
-  },
-  {
    "venue": "Convention Center",
    "title": "Neighborcare All Staff Celebration",
    "date": "2026-09-29",
@@ -4233,14 +4161,6 @@
    "url": "https://www.seattlerep.org/events/special-events/eulogy",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Jules Morrow",
-   "date": "2026-10-01",
-   "time": "19:30:00"
   },
   {
    "venue": "Convention Center",
@@ -4536,14 +4456,6 @@
    "url": "https://www.mopop.org/events/the-brunch-bundle-at-mopop-11"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-10-04",
-   "time": ""
-  },
-  {
    "venue": "Seattle Center",
    "title": "The Northwest Chocolate Festival 2026",
    "date": "2026-10-04",
@@ -4742,14 +4654,6 @@
    "end": "20:41:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-10-05",
-   "time": "19:00:00"
-  },
-  {
    "venue": "Showbox at the Market",
    "title": "Judah & The Lion with Colby! and Band Of Silver",
    "date": "2026-10-05",
@@ -4779,14 +4683,6 @@
    "url": "https://seattlecc.com/upcoming-events/?eventid=36315",
    "type": "expo",
    "building": "Summit Building"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-10-06",
-   "time": ""
   },
   {
    "venue": "Pacific Science Center",
@@ -5094,14 +4990,6 @@
    "url": "https://www.seattlerep.org/events/special-events/eulogy",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Piffle",
-   "date": "2026-10-08",
-   "time": "19:30:00"
   },
   {
    "venue": "Seattle Rep",
@@ -5634,14 +5522,6 @@
    "end": "20:18:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-10-12",
-   "time": "19:00:00"
-  },
-  {
    "venue": "Climate Pledge Arena",
    "title": "RUSH: Fifty Something",
    "date": "2026-10-12",
@@ -5956,14 +5836,6 @@
    "url": "https://www.seattlerep.org/plays/202627-season/eureka-day",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Alexei Kendall-Bray",
-   "date": "2026-10-15",
-   "time": "19:30:00"
   },
   {
    "venue": "Paramount Theatre",
@@ -6533,14 +6405,6 @@
    "end": "18:24:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-10-19",
-   "time": "19:00:00"
-  },
-  {
    "venue": "SIFF Cinema Uptown",
    "title": "You Can See Everything",
    "date": "2026-10-19",
@@ -6589,14 +6453,6 @@
    "url": "https://www.neurocriticalcare.org/Events/Annual-Meeting",
    "type": "expo",
    "building": "Arch Building"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-10-20",
-   "time": ""
   },
   {
    "venue": "SIFF Cinema Uptown",
@@ -6897,14 +6753,6 @@
    "url": "https://www.seattlerep.org/plays/202627-season/eureka-day",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Brother John & The Surrogates",
-   "date": "2026-10-22",
-   "time": "19:30:00"
   },
   {
    "venue": "Paramount Theatre",
@@ -7308,14 +7156,6 @@
    "building": "Arch Building"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Goat Turns 5!!",
-   "date": "2026-10-25",
-   "time": ""
-  },
-  {
    "venue": "Seattle Center",
    "title": "Antiquarian Book Fair",
    "date": "2026-10-25",
@@ -7547,14 +7387,6 @@
    }
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia! Special Time",
-   "date": "2026-10-26",
-   "time": "19:30:00"
-  },
-  {
    "venue": "Seattle Center",
    "title": "Kacey Musgraves : Middle of Nowhere Tour",
    "date": "2026-10-26",
@@ -7672,14 +7504,6 @@
    "date": "2026-10-28",
    "time": "",
    "url": "https://pacificsciencecenter.org/events/laser-one-night/"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-10-28",
-   "time": ""
   },
   {
    "venue": "SIFF Cinema Uptown",
@@ -7880,14 +7704,6 @@
    "url": "https://www.seattlerep.org/plays/202627-season/eureka-day",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Earl Brooks & Jerry Lewis",
-   "date": "2026-10-29",
-   "time": "19:30:00"
   },
   {
    "venue": "Climate Pledge Arena",
@@ -8378,14 +8194,6 @@
    "soldOut": true
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-11-02",
-   "time": "19:00:00"
-  },
-  {
    "venue": "The Crocodile",
    "title": "Fox Stevenson / Mystery Skulls",
    "date": "2026-11-02",
@@ -8504,14 +8312,6 @@
    "url": "https://www.smartsheet.com/engage?srsltid=AfmBOopZMvo7xeAgpx8pBLlReJHoB_gJRiQ4nxkE_tJ0lJAzlKbRVg17",
    "type": "expo",
    "building": "Summit Building"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-11-04",
-   "time": ""
   },
   {
    "venue": "SIFF Cinema Uptown",
@@ -8755,14 +8555,6 @@
    "url": "https://www.seattlerep.org/plays/202627-season/eureka-day",
    "type": "arts",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Theresa Redmond",
-   "date": "2026-11-05",
-   "time": "19:30:00"
   },
   {
    "venue": "The Crocodile",
@@ -9298,14 +9090,6 @@
    "end": "20:12:00"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-11-09",
-   "time": "19:00:00"
-  },
-  {
    "venue": "Showbox at the Market",
    "title": "Lucy Bedroque with pinponpanpon",
    "date": "2026-11-09",
@@ -9635,14 +9419,6 @@
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/eureka-day",
    "type": "arts"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Piffle",
-   "date": "2026-11-12",
-   "time": "19:30:00"
   },
   {
    "venue": "Seattle Rep",
@@ -10190,14 +9966,6 @@
    "url": "https://www.axs.com/events/1534964/story-of-the-year-silverstein-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-11-16",
-   "time": "19:00:00"
-  },
-  {
    "venue": "SIFF Cinema Uptown",
    "title": "You Can See Everything",
    "date": "2026-11-17",
@@ -10384,14 +10152,6 @@
    "type": "community"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-11-19",
-   "time": ""
-  },
-  {
    "venue": "KEXP",
    "title": "Julien Baker Live on KEXP (Open To The Public)",
    "date": "2026-11-19",
@@ -10491,14 +10251,6 @@
     "checked": "2026-11-14T18:30:55.798Z",
     "from": 37.1
    }
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: Cyd Smith & Friends",
-   "date": "2026-11-19",
-   "time": "19:30:00"
   },
   {
    "venue": "Showbox at the Market",
@@ -11129,14 +10881,6 @@
    "url": "https://www.ticketmaster.com/comedy-band-camp-essentials-upgrade-seattle-washington-11-22-2026/event/0F0064861ED0E440"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-11-23",
-   "time": ""
-  },
-  {
    "venue": "SIFF Cinema Uptown",
    "title": "You Can See Everything",
    "date": "2026-11-23",
@@ -11198,14 +10942,6 @@
     "checked": "2026-11-21T00:23:24.988Z",
     "from": 89.84
    }
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-11-23",
-   "time": "19:00:00"
   },
   {
    "venue": "SIFF Cinema Uptown",
@@ -11304,14 +11040,6 @@
     "checked": "2026-11-21T00:55:00.540Z",
     "from": 49.1
    }
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-11-25",
-   "time": ""
   },
   {
    "venue": "SIFF Cinema Uptown",
@@ -11647,14 +11375,6 @@
    "date": "2026-11-27",
    "time": "21:00:00",
    "url": "https://www.axs.com/events/1566275/dennett-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-11-28",
-   "time": ""
   },
   {
    "venue": "Seattle Center",
@@ -12210,14 +11930,6 @@
    "type": "arts"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-11-30",
-   "time": "19:00:00"
-  },
-  {
    "venue": "SIFF Cinema Uptown",
    "title": "Wild Horse Nine",
    "date": "2026-11-30",
@@ -12539,14 +12251,6 @@
    "url": "https://pacificsciencecenter.org/events/igniter-evening-flutter-flourish/"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-12-03",
-   "time": ""
-  },
-  {
    "venue": "Seattle Center",
    "title": "Winterfest Train and Village",
    "date": "2026-12-03",
@@ -12666,14 +12370,6 @@
    "time": "19:30:00",
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
    "type": "arts"
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "The Traveling Goat Presents: G-Ray",
-   "date": "2026-12-03",
-   "time": "19:30:00"
   },
   {
    "venue": "Seattle Rep",
@@ -13168,14 +12864,6 @@
    "type": "concert"
   },
   {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Hockey Happy Hour",
-   "date": "2026-12-06",
-   "time": ""
-  },
-  {
    "venue": "Seattle Center",
    "title": "2026 Seattle Christmas Market",
    "date": "2026-12-06",
@@ -13530,14 +13218,6 @@
    "type": "concert",
    "end": "23:00:00",
    "soldOut": true
-  },
-  {
-   "venue": "The Traveling Goat",
-   "type": "bar",
-   "url": "https://www.travelinggoatseattle.com/events",
-   "title": "Guess What? Trivia!",
-   "date": "2026-12-07",
-   "time": "19:00:00"
   },
   {
    "venue": "SIFF Cinema Uptown",
