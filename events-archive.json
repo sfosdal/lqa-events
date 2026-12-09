@@ -13235,6 +13235,123 @@
    "time": "20:00",
    "url": "https://calendar.thecrocodile.com/shows/emo-orchestra-w-spill-canvas-07-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47950",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-08",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Screen Printing Open Session",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://link.dice.fm/L5a515310571",
+   "type": "community",
+   "end": "20:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "17:58:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43770"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-08",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "18:09:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Slow Joy",
+   "date": "2026-12-08",
+   "time": "18:30:00",
+   "url": "https://link.dice.fm/l91925d2a55c",
+   "type": "concert",
+   "end": "22:30:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Olivia Rodrigo: The Unraveled Tour",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-seattle-washington-12-08-2026/event/0F00649DE731624A",
+   "type": "concert",
+   "capacity": 15949,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T01:05:58.330Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "21:54:00"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Suicide Silence with Emmure, AngelMaker, and Synestia",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1521766/suicide-silence-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:31:00"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Suicide Silence w/ Emmure",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.showboxpresents.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Bryan Andrews",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/bryan-andrews-08-dec",
+   "type": "concert"
   }
  ]
 }
