@@ -13352,6 +13352,134 @@
    "time": "20:00",
    "url": "https://calendar.thecrocodile.com/shows/bryan-andrews-08-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-09",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47951",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-09",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-09",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-09",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43771"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-09",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:13:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "SP 101: Intro to VERA's Screen Print Studio",
+   "date": "2026-12-09",
+   "time": "18:00:00",
+   "url": "https://link.dice.fm/I08ea4993326",
+   "type": "community",
+   "end": "20:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Trivium: Crown In The Grave World Tour",
+   "date": "2026-12-09",
+   "time": "18:35:00",
+   "url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-seattle-washington-12-09-2026/event/0F0064F0E52BE2E9",
+   "type": "concert",
+   "capacity": 3259,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-08T21:27:58.798Z",
+    "from": 67.1
+   }
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Born Of Osiris / Miss May I",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://calendar.thecrocodile.com/shows/born-of-osiris-miss-may-i-09-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Sunday Cruise x Appleseed",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/z3ce020a3386",
+   "status": "cancelled",
+   "type": "concert",
+   "end": "23:00:00",
+   "statusSince": "2026-12-08T22:26:16.250Z"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Mountains on Stage - Winter Edition 2026",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/mountains-on-stage-winter-edition-2026",
+   "movie": true,
+   "end": "22:15:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:31:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: Pay-WITH-Your-CAN",
+   "date": "2026-12-09",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-pay-with-your-can"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Yaelokre with Ben Caplan",
+   "date": "2026-12-09",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1489846/yaelokre-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   }
  ]
 }
