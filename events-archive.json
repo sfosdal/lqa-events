@@ -13480,6 +13480,136 @@
    "date": "2026-12-09",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1489846/yaelokre-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47952",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-10",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "17:58:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43772"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-10",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:31:00"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Washington Capitals",
+   "date": "2026-12-10",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-washington-capitals-seattle-washington-12-10-2026/event/0F0064C4A08EA2DD",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "SN+",
+     "TVAS"
+    ]
+   },
+   "capacity": 16061,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:22:11.049Z",
+    "from": 60.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Hidden Track: Sea Cities Classic's Show",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/S77caec39129",
+   "type": "concert",
+   "end": "22:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-10",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "21:09:00"
+  },
+  {
+   "venue": "On the Boards",
+   "title": "David Roussève/REALITY",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://ontheboards.org/events/26-27/becoming-daddy-af"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Open Captioning",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51899"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47380",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Spike & The Gimme Gimmes with The Riverboat Gamblers, Fan Club",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1616994/spike-the-gimme-gimmes-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
   }
  ]
 }
