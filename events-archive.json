@@ -14176,6 +14176,215 @@
    "date": "2026-12-12",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1497554/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "Halo Fest 2026",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.halowaypoint.com/halofest",
+   "type": "community",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43775"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47955",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Spotlight Card Show",
+   "date": "2026-12-13",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/spotlight-card-show-x47199",
+   "type": "expo"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51757"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "School Of Rock: Season Preview",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://calendar.thecrocodile.com/shows/school-of-rock-season-preview-13-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-13",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47385",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Northwest Junior Pipe Band",
+   "date": "2026-12-13",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-northwest-junior-pipe-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-13",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. New York Giants",
+   "date": "2026-12-13",
+   "time": "13:25:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-new-york-giants-seattle-washington-12-13-2026/event/0F006482E69E74E3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "capacity": 66335,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:52:33.125Z",
+    "from": 175.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-13",
+   "time": "13:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "15:36:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "The Best Christmas Pageant Ever",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "A Year With Frog and Toad KIDS",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/a-year-with-frog-and-toad-kids-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51902"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Artists at The Center: Zje Mongol & Friends",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/artists-at-the-center-zje-mongol-and-friends",
+   "free": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51758"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:01:00"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47386",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Angine de Poitrine",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/angine-de-poitrine-seattle-washington-12-13-2026/event/0F0064D2A7049DB8",
+   "type": "concert",
+   "capacity": 3302,
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-12T18:29:32.824Z"
+   },
+   "soldOut": true
   }
  ]
 }
