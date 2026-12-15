@@ -14385,6 +14385,81 @@
     "checked": "2026-11-12T18:29:32.824Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43776"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47956",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-14",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-14",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:37:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Muppet Christmas Carol",
+   "date": "2026-12-14",
+   "time": "18:30:00",
+   "url": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol",
+   "end": "19:59:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-14",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:16:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-14",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "21:21:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Victoria Monét: Frequency Of Love Tour",
+   "date": "2026-12-14",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-seattle-washington-12-14-2026/event/0F00656ADC9AD2F0",
+   "type": "concert",
+   "capacity": 3259,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T02:42:17.069Z",
+    "from": 67.6
+   }
   }
  ]
 }
