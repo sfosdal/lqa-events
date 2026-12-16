@@ -14460,6 +14460,93 @@
     "checked": "2026-12-14T02:42:17.069Z",
     "from": 67.6
    }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43777"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47957",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Screen Printing Open Session",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://link.dice.fm/Eb346a67f4f2",
+   "type": "community",
+   "end": "20:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:01:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-15",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "18:21:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "date": "2026-12-15",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "movie": true,
+   "end": "19:12:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Hidden Track: Mx'ed Nuts",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/H82022b2578c",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "21:22:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "21:37:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Spell Slayers Live | Magic: The Gathering Commander with Bosco, Irene the Alien, Ify Nwadiwe, Midori Monet",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-commander-with-bosco-irene-the-alien-ify-nwadiwe-midori-monet-15-dec",
+   "type": "concert"
   }
  ]
 }
