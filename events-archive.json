@@ -14665,6 +14665,121 @@
    "time": "20:00",
    "url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-don-t-16-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43779"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47959",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-17",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:36:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-17",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:22:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "movie": true,
+   "end": "19:12:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-17",
+   "time": "18:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "22:00:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Mohanad Elshieky: Green Books",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mohanad-elshieky-green-books-the-crocodile-tickets/14768543",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:05.674Z",
+    "from": 43.59
+   }
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Rascal Rae, Sugarpea, Maestro",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/m47d719eece1",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "21:37:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available & Best Availability",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Staged Reading: Thornton Wilder's The Long Christmas Dinner",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/long-christmas-dinner",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51903"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
   }
  ]
 }
