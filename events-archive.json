@@ -14780,6 +14780,148 @@
    "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
    "type": "arts",
    "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43780"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-18",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47960",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-18",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "18:45:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-18",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-18",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:37:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Symetra Holiday Film Series at Winterfest: Elf",
+   "date": "2026-12-18",
+   "time": "18:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/symetra-holiday-film-series-at-winterfest-elf",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "JUNHEE",
+   "date": "2026-12-18",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1690260/junhee-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "The Home Team - 10 Year Anniversary",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://link.dice.fm/o8dc59213010",
+   "type": "concert",
+   "end": "23:30:00",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "21:21:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Young Rep Night & Insider Tour Add-On Available",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "The Best Christmas Pageant Ever",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51904"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47388",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-18",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Holidaze Burlesque Presents: Babes in Toyland at Hotel Crocodile",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "url": "https://calendar.thecrocodile.com/shows/holidaze-burlesque-presents-babes-in-toyland-at-hotel-crocodile-18-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Colors Presents: R&B Only",
+   "date": "2026-12-18",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1606975/colors-presents-r-b-only-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Dumb Nathan Fielder Rave",
+   "date": "2026-12-18",
+   "time": "22:30",
+   "url": "https://calendar.thecrocodile.com/shows/dumb-nathan-fielder-rave-18-dec",
+   "type": "concert"
   }
  ]
 }
