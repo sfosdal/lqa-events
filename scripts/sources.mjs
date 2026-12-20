@@ -1,0 +1,527 @@
+
+const MONTHS = {
+  january: 1, february: 2, march: 3, april: 4, may: 5, june: 6,
+  july: 7, august: 8, september: 9, october: 10, november: 11, december: 12,
+};
+
+const pad = (n) => String(n).padStart(2, '0');
+
+function decodeEntities(s) {
+  return String(s)
+    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&(?:#0?39|apos|rsquo|lsquo);/g, "'")
+    .replace(/&(?:#8211|ndash|#45);/g, '-').replace(/&(?:#8212|mdash);/g, '—')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => { try { return String.fromCodePoint(Number(n)); } catch { return ''; } })
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => { try { return String.fromCodePoint(parseInt(h, 16)); } catch { return ''; } })
+    .replace(/\s+/g, ' ').trim();
+}
+
+export function parseClockTime(s) {
+  const m = String(s).trim().match(/^(\d{1,2}):(\d{2})\s*([ap])\.?m\.?$/i);
+  if (!m) return '';
+  let h = Number(m[1]) % 12;
+  if (m[3].toLowerCase() === 'p') h += 12;
+  return `${pad(h)}:${m[2]}:00`;
+}
+
+
+export function tmType(classification) {
+  const seg = (classification?.segment?.name || '').toLowerCase();
+  if (seg === 'music') return 'concert';
+  if (seg === 'sports') return 'sports';
+  if (seg.startsWith('arts')) return 'arts';
+  if (seg === 'film') return 'movie';
+  return '';
+}
+
+export function diceType(typeTags) {
+  const tags = (typeTags || []).map((t) => String(t).toLowerCase());
+  if (tags.some((t) => t.startsWith('music:'))) return 'concert';
+  if (tags.some((t) => /^culture:(comedy|theatre|theater|dance|performance)/.test(t))) return 'arts';
+  if (tags.some((t) => t === 'culture:film')) return 'movie';
+  if (tags.some((t) => /^culture:(workshop|talk|class)/.test(t))) return 'community';
+  return '';
+}
+
+const SC_THEATRES = new Set(['Bagley Wright Theatre', 'Bagley Wright Theatre Poncho Forum', 'Leo Kreielsheimer Theatre', 'Cornish Playhouse']);
+export function scType(tags) {
+  const t = (tags || []).map(String);
+  if (t.some((x) => SC_THEATRES.has(x))) return 'arts';
+  if (t.includes('Exhibition Hall')) return 'expo';
+  if (t.includes('Concerts')) return 'concert';
+  if (t.includes('Sports & Fitness')) return 'sports';
+  if (t.some((x) => /^(Festivals|Walks & Runs|Fundraisers & Auctions)$/.test(x))) return 'community';
+  if (t.includes('Arts')) return 'arts';
+  return '';
+}
+
+const SCC_EXPO = new Set(['CTS', 'CNS', 'CTC', 'CCC', 'CCO', 'TRS']);
+const SCC_SKIP_TYPE = new Set(['1STP', '1STEX']);
+export function mapSccEvents(rows, venueLabel, maxDays = 7) {
+  const out = [];
+  for (const r of rows || []) {
+    if (!r.title || !r.start) continue;
+    if (SCC_SKIP_TYPE.has(r.type) || r.class === 'TOU' || String(r.private) === 'true') continue;
+    const start = r.start.slice(0, 10), end = (r.end || r.start).slice(0, 10);
+    const url = r.webAddress || `https://seattlecc.com/upcoming-events/?eventid=${r.eventId}`;
+    const type = SCC_EXPO.has(r.type) ? 'expo' : 'community';
+    let d = new Date(`${start}T12:00:00Z`);
+    for (let i = 0; i < maxDays; i++) {
+      const date = d.toISOString().slice(0, 10);
+      if (date > end) break;
+      const ev = { venue: venueLabel, title: r.title, date, time: '', url, type };
+      if (r.venue) ev.building = r.venue;
+      out.push(ev);
+      d = new Date(d.getTime() + 86400e3);
+    }
+  }
+  return out;
+}
+
+export function mccawUrlMap(xml) {
+  const map = new Map();
+  for (const it of String(xml).match(/<item>[\s\S]*?<\/item>/g) || []) {
+    const t = it.match(/<title>([\s\S]*?)<\/title>/), l = it.match(/<link>([\s\S]*?)<\/link>/);
+    if (t && l) map.set(decodeEntities(t[1]).toLowerCase(), l[1].trim());
+  }
+  return map;
+}
+
+
+function gridDate(text, pageYear, pageMonth) {
+  const m = String(text).match(/([A-Za-z]+)\s+(\d{1,2})\s*$/);
+  const mon = m && MONTHS[m[1].toLowerCase()];
+  if (!mon) return '';
+  let year = pageYear;
+  if (mon - pageMonth > 6) year--; else if (pageMonth - mon > 6) year++;
+  return `${year}-${pad(mon)}-${pad(Number(m[2]))}`;
+}
+
+export function parseSctCalendar(html, pageYear, pageMonth) {
+  const out = [];
+  const days = String(html).split(/<div class="day-of-the-month-full">/).slice(1);
+  for (const seg of days) {
+    const date = gridDate((seg.match(/^([^<]+)</) || [, ''])[1], pageYear, pageMonth);
+    if (!date) continue;
+    const body = seg.split(/<li id="\d+"/)[0];
+    for (const li of body.match(/<li class="event">[\s\S]*?<\/li>/g) || []) {
+      const kind = (li.match(/<span class="(mainstage|event|sct-class)">/) || [])[1];
+      if (!kind || kind === 'sct-class') continue;
+      const a = li.match(/<a href="([^"]+)"[^>]*>\s*([\s\S]*?)\s*<\/a>/);
+      if (!a) continue;
+      out.push({
+        title: decodeEntities(a[2]), date,
+        time: parseClockTime((li.match(/event-time">\s*([^<]*?)\s*</) || [, ''])[1].replace(/\s+/g, ' ')),
+        url: a[1], type: kind === 'mainstage' ? 'arts' : 'community',
+      });
+    }
+  }
+  return out;
+}
+
+export function parseMopopCalendar(html) {
+  const out = [];
+  const re = /<div data-text="[^"]*" data-date="([^"]*)" data-title="([^"]*)" class="calendar-dot-item">[\s\S]*?href="([^"]*)" class="calendar-dot-link"/g;
+  for (let m; (m = re.exec(String(html))); ) {
+    const d = m[1].match(/([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/);
+    const mon = d && MONTHS[d[1].toLowerCase()];
+    if (!mon) continue;
+    out.push({ title: decodeEntities(m[2]), date: `${d[3]}-${pad(mon)}-${pad(Number(d[2]))}`, time: '', url: new URL(m[3], 'https://www.mopop.org/').href });
+  }
+  return out;
+}
+
+export function parsePacsciEvents(html) {
+  const out = [];
+  for (const card of String(html).match(/<article class="event-teaser"[\s\S]*?<\/article>/g) || []) {
+    const a = card.match(/<h2><a href="([^"]+)">([\s\S]*?)<\/a><\/h2>/);
+    const d = card.match(/teaser__date">\s*([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/);
+    const mon = d && MONTHS[d[1].toLowerCase()];
+    if (!a || !mon) continue;
+    const ev = { title: decodeEntities(a[2]), date: `${d[3]}-${pad(mon)}-${pad(Number(d[2]))}`, time: '', url: a[1] };
+    if (/teaser__cost">\s*Free\s*</.test(card)) ev.free = true;
+    out.push(ev);
+  }
+  return out;
+}
+
+export function parseKexpEvents(html) {
+  const out = [];
+  for (const art of String(html).match(/<article class="[^"]*EventItem[^"]*">[\s\S]*?<\/article>/g) || []) {
+    const a = art.match(/<h3[^>]*><a href="([^"]+)">([\s\S]*?)<\/a><\/h3>/);
+    const start = art.match(/<span class="start">\s*(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2})/);
+    if (!a || !start) continue;
+    const loc = (art.match(/maps\.google\.com[^>]*>\s*([\s\S]*?)\s*<\/a>/) || [, ''])[1].replace(/\s+/g, ' ');
+    const ev = { title: decodeEntities(a[2]), date: `${start[3]}-${start[1]}-${start[2]}`, time: `${start[4]}:${start[5]}:00`, url: new URL(a[1], 'https://www.kexp.org/').href, location: loc };
+    const end = art.match(/<span class="end">\s*(\d{2})\/(\d{2})\/(\d{4})\s+(\d{2}):(\d{2})/);
+    if (end && `${end[3]}-${end[1]}-${end[2]}` === ev.date && `${end[4]}:${end[5]}:00` > ev.time) ev.end = `${end[4]}:${end[5]}:00`;
+    out.push(ev);
+  }
+  return out;
+}
+
+export function parseScCards(html) {
+  return String(html).split(/event-list__time">/).slice(1).map((seg) => {
+    const time = seg.match(/^\s*([^<]*?)\s*</);
+    const a = seg.match(/event-list__title">\s*<a href="([^"]+)"[^>]*>\s*([\s\S]*?)\s*<\/a>/);
+    if (!a) return null;
+    const tg = seg.match(/event-list__tags">([\s\S]*?)<\/div>/);
+    return {
+      title: decodeEntities(a[2]),
+      time: parseClockTime(time ? time[1] : ''),
+      url: new URL(a[1], 'https://www.seattlecenter.com/').href,
+      free: /event-list__price">[\s\S]{0,120}?Free Event/.test(seg),
+      tags: tg ? [...tg[1].matchAll(/<span>\s*([^<]*?)\s*<\/span>/g)].map((m) => decodeEntities(m[1])).filter(Boolean) : [],
+    };
+  }).filter(Boolean);
+}
+
+export function parseScListing(html) {
+  return String(html).split(/date-bar__date">/).flatMap((seg, i) => {
+    const monthDay = i === 0 ? '' : decodeEntities((seg.match(/^\s*([^<]*?)\s*</) || [, ''])[1]);
+    return parseScCards(seg).map((c) => ({ ...c, monthDay }));
+  });
+}
+
+export function scListingDates(cards, todayISO) {
+  let year = Number(todayISO.slice(0, 4));
+  let prev = Number(todayISO.slice(5, 7)) * 31 + Number(todayISO.slice(8, 10));
+  return cards.map((c) => {
+    const m = String(c.monthDay).match(/^([A-Za-z]+)\.?\s+(\d{1,2})$/);
+    const mon = m && MONTHS[m[1].toLowerCase()];
+    if (!mon) return { ...c, date: '' };
+    const cur = mon * 31 + Number(m[2]);
+    if (prev - cur > 180) year++;
+    prev = cur;
+    return { ...c, date: `${year}-${pad(mon)}-${pad(Number(m[2]))}` };
+  });
+}
+
+export function parseScVenueCats(html) {
+  const at = String(html).search(/fieldset__legend[^>]*>[^<]*Facility\/Venue|>\s*Facility\/Venue\s*</);
+  if (at === -1) return [];
+  const cats = [];
+  const re = /name="cats" value="(\d+)"[^>]*>\s*<label[^>]*>\s*([^<]+?)\s*<\/label>/g;
+  re.lastIndex = at;
+  for (let m; (m = re.exec(html)); ) cats.push({ id: m[1], label: decodeEntities(m[2]) });
+  return cats;
+}
+
+export function parseScDetailDate(html) {
+  const m = String(html).match(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s*(\d{4})\b/);
+  if (!m) return '';
+  return `${m[3]}-${pad(MONTHS[m[1].toLowerCase()])}-${pad(Number(m[2]))}`;
+}
+
+export function parseSiffScreenings(html, venueRe = /^SIFF Cinema Uptown/) {
+  const s = String(html);
+  const links = [];
+  for (const m of s.matchAll(/href="(\/(?:cinema\/in-theaters|programs-and-events|events|festival)\/[^"#?]+)"/g)) {
+    links.push({ at: m.index, url: m[1] });
+  }
+  const fmt = (ms) => new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).format(new Date(ms));
+  const best = new Map();
+  for (const m of s.matchAll(/data-screening="([^"]+)"/g)) {
+    let d;
+    try { d = JSON.parse(decodeEntities(m[1])); } catch { continue; }
+    if (!d.EventName || !venueRe.test(d.VenueName || '')) continue;
+    const ms = Number((String(d.Showtime || '').match(/\d+/) || [])[0]);
+    if (!ms) continue;
+    const [date, time] = fmt(ms).split(' ');
+    let link = '';
+    for (const l of links) { if (l.at < m.index) link = l.url; else break; }
+    const ev = {
+      title: decodeEntities(d.EventName),
+      date, time,
+      url: link ? `https://www.siff.net${link}` : 'https://www.siff.net/calendar',
+    };
+    if (link.startsWith('/cinema/in-theaters/')) ev.movie = true;
+    const endMs = Number((String(d.ShowtimeEnd || '').match(/\d+/) || [])[0]);
+    if (endMs) {
+      const [endDate, endTime] = fmt(endMs).split(' ');
+      if (endDate === date && endTime > time) ev.end = endTime;
+    }
+    const k = `${ev.title}|${date}`;
+    if (!best.has(k) || time < best.get(k).time) best.set(k, ev);
+  }
+  return [...best.values()];
+}
+
+export function mapOtbEvents(data, venueLabel = 'On the Boards') {
+  const fmt = (ms) => new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).format(new Date(ms));
+  const nextDay = (d) => new Date(Date.parse(`${d}T12:00:00Z`) + 86400e3).toISOString().slice(0, 10);
+  const out = [];
+  for (const it of data?.upcoming || []) {
+    if (!it.title || !it.startDate) continue;
+    const [first, time] = fmt(it.startDate).split(' ');
+    const last = it.endDate > it.startDate ? fmt(it.endDate).split(' ')[0] : first;
+    const url = it.fullUrl ? `https://ontheboards.org${it.fullUrl}` : 'https://ontheboards.org/events';
+    for (let d = first, i = 0; d <= last && i < 6; d = nextDay(d), i++) {
+      out.push({ venue: venueLabel, title: decodeEntities(it.title), date: d, time, url });
+    }
+  }
+  return out;
+}
+
+const REP_HOUSES = /^(Bagley Wright|Leo K\.?|Poncho Forum)/i;
+const REP_NOT_A_SHOW = /studios|for adults|for youth/i;
+export function mapRepEvents(data, venueLabel = 'Seattle Rep') {
+  const out = [];
+  for (const it of Array.isArray(data) ? data : []) {
+    if (it.show_in_listings === false || !it.title || !it.perf_date) continue;
+    if (!REP_HOUSES.test(String(it.facility || ''))) continue;
+    if (REP_NOT_A_SHOW.test(String(it.tag || ''))) continue;
+    const m = String(it.perf_date).match(/^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2}:\d{2})/);
+    if (!m) continue;
+    const extras = (it.keywords || [])
+      .filter((k) => /^(Special Performances|Accessibility)$/.test(String(k.category || '').trim()))
+      .map((k) => String(k.keyword || '').trim()).map((k) => (k === 'Preview Performance' ? k : k.replace(/ Performance$/, ''))).filter(Boolean);
+    const title = decodeEntities(it.title) + (extras.length ? `: ${extras.join(' & ')}` : '');
+    const ev = { venue: venueLabel, title, date: m[1], time: m[2], url: it.event_url || 'https://www.seattlerep.org/plays/calendar', type: 'arts' };
+    if (it.is_sold_out) ev.soldOut = true;
+    out.push(ev);
+  }
+  return out;
+}
+
+export function mapDiceEvents(data, venueLabel) {
+  const fmt = (iso, tz) => new Intl.DateTimeFormat('sv-SE', {
+    timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).format(new Date(iso));
+  return (data?.data || [])
+    .filter((e) => e.name && e.date)
+    .map((e) => {
+      const tz = e.timezone || 'America/Los_Angeles';
+      const [date, time] = fmt(e.date, tz).split(' ');
+      const ev = { venue: venueLabel, title: e.name, date, time, url: e.url || '' };
+      if (e.status === 'cancelled' || e.status === 'postponed') ev.status = e.status;
+      const type = diceType(e.type_tags);
+      if (type) ev.type = type;
+      if (e.date_end) {
+        const [endDate, endTime] = fmt(e.date_end, tz).split(' ');
+        if (endDate === date && endTime > time) ev.end = endTime;
+      }
+      if (/\b21\s*(\+|and (over|up))|\b21\+/i.test(String(e.age_limit || ''))) ev.age21 = true;
+      if (e.sold_out) ev.soldOut = true;
+      return ev;
+    });
+}
+
+export function parseBlockPartyArtists(html, todayISO) {
+  const src = String(html);
+  const main = src.includes('<main') ? src.slice(src.indexOf('<main'), src.indexOf('</main>') > 0 ? src.indexOf('</main>') : undefined) : src;
+  const banner = src.match(/alt="[^"]*\b(20\d\d) ARTISTS\b/i);
+  const bannerYear = banner ? Number(banner[1]) : 0;
+  const today = new Date(`${todayISO || new Date().toISOString().slice(0, 10)}T12:00:00Z`);
+  const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
+  const dateFor = (weekday, mon, day) => {
+    if (bannerYear) return `${bannerYear}-${pad(mon)}-${pad(day)}`;
+    const wd = WEEKDAYS.indexOf(weekday.toLowerCase());
+    const y0 = today.getUTCFullYear();
+    const fits = [];
+    for (let y = y0 - 1; y <= y0 + 2; y++) {
+      const d = new Date(Date.UTC(y, mon - 1, day, 12));
+      if (d.getUTCMonth() !== mon - 1) continue;
+      if (wd >= 0 && d.getUTCDay() !== wd) continue;
+      fits.push([Math.abs(d - today), y]);
+    }
+    if (!fits.length) return '';
+    fits.sort((a, b) => a[0] - b[0]);
+    return `${fits[0][1]}-${pad(mon)}-${pad(day)}`;
+  };
+  const days = [];
+  const re = /data-marquee-items="([^"]*)"|(?:CHBP_)?Artist\+?Square_([^"?/\s]+?)\.(?:png|jpe?g|webp)\b/g;
+  let m;
+  while ((m = re.exec(main))) {
+    if (m[1] !== undefined) {
+      let text = '';
+      try { text = (JSON.parse(decodeEntities(m[1])) || []).map((x) => x && x.text).filter(Boolean).join(' '); } catch { text = decodeEntities(m[1]); }
+      const dm = text.match(/\b(sunday|monday|tuesday|wednesday|thursday|friday|saturday),?\s+([a-z]{3,9})\.?\s+(\d{1,2})\b/i);
+      if (!dm) continue;
+      const mon = MONTHS[Object.keys(MONTHS).find((k) => k.startsWith(dm[2].slice(0, 3).toLowerCase()))];
+      if (!mon) continue;
+      const date = dateFor(dm[1], mon, Number(dm[3]));
+      if (!date) continue;
+      let day = days.find((d) => d.date === date);
+      if (!day) { day = { date, lineup: [] }; days.push(day); }
+      days.current = day;
+      continue;
+    }
+    if (!days.current) continue;
+    let name = m[2].replace(/\+/g, ' ');
+    try { name = decodeURIComponent(name); } catch { }
+    name = name.replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
+    if (name && !days.current.lineup.includes(name)) days.current.lineup.push(name);
+  }
+  delete days.current;
+  return days.filter((d) => d.lineup.length).map((d) => ({
+    title: d.lineup.slice(0, 3).join(', '),
+    date: d.date, time: '', lineup: d.lineup,
+  }));
+}
+
+
+export function parseBumbershootSchedule(scheduleHtml, lineupHtml = '') {
+  const s = String(scheduleHtml);
+  const WD = /^(?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day$/;
+  const heads = [];
+  for (const m of s.matchAll(/<h2[^>]*>\s*((?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day), ([A-Z][a-z]{2,8})\.? (\d{1,2})\s*<\/h2>/g)) heads.push({ at: m.index, weekday: m[1], month: m[2].toLowerCase(), day: Number(m[3]) });
+  const dates = [];
+  for (const m of s.matchAll(/data-schedule-day="(\d{4}-\d\d-\d\d)"/g)) dates.push({ at: m.index, date: m[1] });
+  const year = (s.match(/Bumbershoot[^<]{0,60}?(20\d\d)/) || [])[1];
+  const monthNo = (name) => MONTHS[name] || MONTHS[Object.keys(MONTHS).find((k) => k.startsWith(name)) || ''];
+  const to24 = (t) => parseClockTime(t).slice(0, 5);
+  const rowRe = /aria-label="(\d{1,2}:\d\d [AP]M) - (\d{1,2}:\d\d [AP]M)"><span[^>]*>[^<]*<\/span><span[^>]*><span>to<\/span><span>[^<]*<\/span><\/span><\/div><div[^>]*><p[^>]*>([^<]+)<\/p><div[^>]*><p[^>]*>([^<]+)<\/p><span[^>]*>(Music|Arts)<\/span>/g;
+  const billing = {};
+  for (const m of String(lineupHtml).matchAll(/<article[^>]*>([\s\S]*?)<\/article>/g)) {
+    const name = (m[1].match(/<h3[^>]*>([^<]+)<\/h3>/) || [])[1];
+    const day = (m[1].match(/>((?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day)</) || [])[1];
+    if (name && day) (billing[day] = billing[day] || []).push(decodeEntities(name));
+  }
+  const out = [];
+  heads.forEach((h, k) => {
+    const end = k + 1 < heads.length ? heads[k + 1].at : s.length;
+    const seg = s.slice(h.at, end);
+    const dm = dates.find((d) => d.at > h.at && d.at < end);
+    const mo = monthNo(h.month);
+    const date = dm ? dm.date : year && mo ? `${year}-${pad(mo)}-${pad(h.day)}` : null;
+    if (!date || !WD.test(h.weekday)) return;
+    const seen = new Set(); const music = []; let arts = 0;
+    for (const m of seg.matchAll(rowRe)) {
+      const key = `${m[3]}|${m[4]}|${m[1]}`;
+      if (seen.has(key)) continue; seen.add(key);
+      if (m[5] === 'Arts') { arts++; continue; }
+      music.push({ act: decodeEntities(m[3]), stage: decodeEntities(m[4]), start: to24(m[1]), end: to24(m[2]) });
+    }
+    if (!music.length && !arts) return;
+    const stages = [];
+    music.sort((a, b) => a.start.localeCompare(b.start)).forEach((r) => {
+      let st = stages.find((x) => x.stage === r.stage);
+      if (!st) { st = { stage: r.stage, acts: [] }; stages.push(st); }
+      st.acts.push({ act: r.act, start: r.start, end: r.end });
+    });
+    const bill = billing[h.weekday] || [];
+    const lineup = bill.length ? bill : (stages[0] ? stages[0].acts.map((a) => a.act).reverse() : []);
+    out.push({
+      title: lineup.slice(0, 3).join(', ') || 'Bumbershoot',
+      date, time: music.length ? music[0].start : '',
+      lineup, sets: stages, arts,
+    });
+  });
+  return out;
+}
+
+export function mapPrideFestEvents(json, base = 'https://www.seattlepridefest.org') {
+  const items = [...((json && json.upcoming) || []), ...((json && json.past) || [])];
+  const fmt = (ms) => new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', hour12: false,
+  }).format(new Date(ms));
+  const seen = new Set();
+  return items
+    .filter((it) => /^pridefest\b/i.test(String(it.title || '').trim()) && Number(it.startDate) > 0 && Number(it.endDate) - Number(it.startDate) >= 4 * 3600 * 1000)
+    .map((it) => {
+      const start = fmt(Number(it.startDate)), end = fmt(Number(it.endDate));
+      const title = String(it.title).trim().replace(/\s+(?:is\s.*|20\d\d)$/i, '');
+      return { title, date: start.slice(0, 10), time: start.slice(11, 16), end: end.slice(11, 16), url: base + (it.fullUrl || '/schedule'), free: true };
+    })
+    .filter((e) => { const k = e.date + '|' + e.title; if (seen.has(k)) return false; seen.add(k); return true; })
+    .sort((a, b) => a.date.localeCompare(b.date));
+}
+
+export function parseFolklifeDates(html) {
+  const m = String(html).match(/<h2[^>]*>\s*([A-Z][a-z]+)\.? (\d{1,2})\s*[-–]\s*(?:([A-Z][a-z]+)\.? )?(\d{1,2}),? (20\d\d)\s*<\/h2>/);
+  if (!m) return [];
+  const m1 = MONTHS[m[1].toLowerCase()], m2 = m[3] ? MONTHS[m[3].toLowerCase()] : m1;
+  if (!m1 || !m2) return [];
+  const out = [];
+  const d = new Date(Date.UTC(Number(m[5]), m1 - 1, Number(m[2])));
+  const last = Date.UTC(Number(m[5]), m2 - 1, Number(m[4]));
+  for (let i = 0; i < 10 && d.getTime() <= last; i++, d.setUTCDate(d.getUTCDate() + 1)) {
+    out.push({ title: 'Northwest Folklife Festival', date: d.toISOString().slice(0, 10), time: '', free: true });
+  }
+  return out;
+}
+
+const SHOWBOX_ROOMS = { 'The Showbox': 'Showbox at the Market', 'Showbox SoDo': 'Showbox SoDo' };
+export function parseShowboxEvents(html) {
+  const out = [];
+  for (const entry of String(html).split(/<div class="entry /).slice(1)) {
+    const seg = entry.replace(/\s+/g, ' ');
+    const room = seg.match(/<span class="venue">.*?<\/span>\s*([^<]+)<\/span>/);
+    const venue = room && SHOWBOX_ROOMS[room[1].trim()];
+    if (!venue) continue;
+    const h3 = seg.match(/<h3[^>]*>\s*<a[^>]*>\s*([^<]*?)\s*<\/a>/);
+    const dm = seg.match(/<span class="date">.*?<\/span>\s*(?:[A-Za-z]{3},\s*)?([A-Za-z]+)\.? (\d{1,2}), (\d{4})\s*</);
+    if (!h3 || !dm) continue;
+    const mon = MONTHS[Object.keys(MONTHS).find((k) => k.startsWith(dm[1].slice(0, 3).toLowerCase()))];
+    if (!mon) continue;
+    let title = decodeEntities(h3[1]);
+    const h4 = seg.match(/<h4[^>]*>([^<]+)<\/h4>/);
+    const support = h4 && decodeEntities(h4[1]).trim();
+    if (support && /^with /i.test(support)) title += ` ${support}`;
+    const tm = seg.match(/<span class="time">.*?<\/span>\s*(?:Show|Doors)?\s*(\d{1,2}:\d{2}\s*[AP]M)/i);
+    const tickets = seg.match(/href="([^"]+)"[^>]*class="btn-tickets[^"]*"[^>]*>(?:<i[^>]*><\/i>)?\s*([^<]*)</);
+    const detail = seg.match(/href="(https?:\/\/www\.showboxpresents\.com\/events\/detail\/\d+)"/);
+    const ev = {
+      venue, title,
+      date: `${dm[3]}-${pad(mon)}-${pad(dm[2])}`,
+      time: tm ? parseClockTime(tm[1]) : '',
+      url: (tickets && tickets[1]) || (detail && detail[1]) || 'https://www.showboxpresents.com/events',
+    };
+    const word = tickets ? tickets[2].trim().toLowerCase() : '';
+    if (/postponed|rescheduled/.test(word)) ev.status = 'postponed';
+    else if (/cancel/.test(word)) ev.status = 'cancelled';
+    else if (/sold out/.test(word)) ev.soldOut = true;
+    out.push(ev);
+  }
+  return out;
+}
+
+const MLB = 'https://www.mlb.com';
+function nextData(html) {
+  const m = /<script id="__NEXT_DATA__" type="application\/json">([\s\S]*?)<\/script>/.exec(String(html || ''));
+  if (!m) return null;
+  try { return JSON.parse(m[1]); } catch { return null; }
+}
+export function parseMarinersIndex(html) {
+  const data = nextData(html);
+  const out = []; const seen = new Set();
+  const walk = (o) => {
+    if (Array.isArray(o)) { o.forEach(walk); return; }
+    if (!o || typeof o !== 'object') return;
+    if (o.type === 'featured-content') {
+      const path = o.media?.url || o.url || '';
+      if (/^\/mariners\/tickets\/events\/[^/?#]+/.test(path) && !seen.has(path)) { seen.add(path); out.push({ url: MLB + path, alt: String(o.media?.altText || '') }); }
+    }
+    Object.values(o).forEach(walk);
+  };
+  walk(data);
+  return out;
+}
+export function parseMarinersEvent(html, { url: pageUrl = '', alt = '' } = {}, today = new Date()) {
+  const data = nextData(html);
+  const text = data ? JSON.stringify(data) : String(html || '');
+  const heads = []; const walk = (o) => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.type === 'heading' && o.headingText) heads.push(String(o.headingText)); Object.values(o).forEach(walk); } };
+  walk(data);
+  const MONTH = '(January|February|March|April|May|June|July|August|September|October|November|December)';
+  const head = heads.map((h) => new RegExp(`^(.+?) at T-Mobile Park on ${MONTH}\\s+([\\d,&\\s-]+?)\\s*$`, 'i').exec(h.replace(/\s+/g, ' ').trim())).find(Boolean);
+  if (!head) return [];
+  const [, title, month, daysText] = head;
+  const days = (daysText.match(/\d{1,2}/g) || []).map(Number);
+  const ym = new RegExp(`${month}\\s+\\d{1,2}[^.]{0,20}?,?\\s*(20\\d\\d)`, 'i').exec(text) || new RegExp(`${month}\\s+\\d{1,2}[^.]{0,20}?,?\\s*(20\\d\\d)`, 'i').exec(alt);
+  const mo = MONTHS[month.toLowerCase()];
+  let year = ym ? Number(ym[1]) : today.getUTCFullYear();
+  if (!ym && Date.UTC(year, mo - 1, days[0] || 1) < Date.now() - 31 * 86400e3) year += 1;
+  const link = /https?:\/\/[^"'\\\s]*fansfirsttickets\.com[^"'\\\s]*/.exec(text) || /https?:\/\/(?!am\.)[^"'\\\s]*(?:tickets\.com|ticketmaster\.com)[^"'\\\s]*/.exec(text);
+  const ticket = link ? link[0].replace(/\\u0026/g, '&') : pageUrl;
+  return days.map((d) => ({ venue: 'T-Mobile Park', title: title.trim(), date: `${year}-${pad(mo)}-${pad(d)}`, time: '', url: ticket, type: 'sports' }));
+}
