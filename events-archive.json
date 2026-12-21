@@ -15206,6 +15206,211 @@
    "time": "22:00",
    "url": "https://calendar.thecrocodile.com/shows/gimme-gimme-disco-19-dec",
    "type": "concert"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "Singing Angels Service",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://seattlecc.com/upcoming-events/?eventid=67256",
+   "type": "community",
+   "building": "Summit Building"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43782"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-20",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47962",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-20",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-20",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51761"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-20",
+   "time": "11:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "14:55:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Artists at The Center: Northwest Tap Connection",
+   "date": "2026-12-20",
+   "time": "12:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/artists-at-the-center-northwest-tap-connection",
+   "free": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-20",
+   "time": "12:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "14:22:00"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-20",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47391",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-20",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "14:51:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "The Best Christmas Pageant Ever",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51906"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Washington Trumpet Guild Trumpet Christmas",
+   "date": "2026-12-20",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-washington-trumpet-guild-trumpet-christmas",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-20",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-20",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51762"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Torrent vs. Vegas Vanguards",
+   "date": "2026-12-20",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/seattle-torrent-vs-vegas-vanguards-seattle-washington-12-20-2026/event/0F006537D6A8D07B",
+   "type": "sports",
+   "capacity": 15692,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:50:20.645Z",
+    "from": 49.1
+   }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Greater Seattle Tubachristmas",
+   "date": "2026-12-20",
+   "time": "17:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-greater-seattle-tubachristmas",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-20",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47392",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "The Best Christmas Pageant Ever",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-20",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-20",
+   "time": "19:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "22:07:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Magenta Wave",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/magenta-wave-20-dec",
+   "type": "concert"
   }
  ]
 }
