@@ -15838,6 +15838,103 @@
    "time": "19:30:00",
    "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51274",
    "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43786"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47966",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-24",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-24",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51767"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-24",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51275",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-24",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "16:00:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-24-2026/event/0F00651CD9AD3792",
+   "type": "arts",
+   "capacity": 3016,
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T09:44:56.498Z",
+    "from": 154.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-24",
+   "time": "13:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "15:06:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51909"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-24",
+   "time": "17:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "18:45:00"
   }
  ]
 }
